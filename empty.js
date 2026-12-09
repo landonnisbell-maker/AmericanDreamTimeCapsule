@@ -1,0 +1,1 @@
+/* analytics omitted in static reference */

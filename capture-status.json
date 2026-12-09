@@ -1,0 +1,43 @@
+{
+  "source": "ARC-CAPTURE-20261209-143115-494.zip",
+  "resources": 278,
+  "routes": [
+    ".",
+    "news-watch",
+    "profile",
+    "work/depthfirst",
+    "work/scza",
+    "work/pollen",
+    "work/makereign-academy",
+    "work/rumor",
+    "work/refresh",
+    "work/remyshoots"
+  ],
+  "complete_videos": [
+    "work/rumor/whos-going.c32cd7.mp4",
+    "work/rumor/ticket.3aceeb.mp4",
+    "work/rumor/guestlist.42a09d.mp4",
+    "media/video/4655ec6c497bfe49f56e184b1d4481e2387c8661.mp4",
+    "media/video/f9a29174e29e77a2157bf3d9c9ce0cc227f49a0e.mp4",
+    "media/video/e95950982c1b838f98402b23d098b381c79c3943.mp4"
+  ],
+  "incomplete_videos": [
+    "https://www.arcmarumo.com/work/rumor/home.8daff2.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/cf27583416587e82347c4c3a040bf07c1bf7c1a8.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/4499754e9b6688e5656571ebb71ef82fc72a5715.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/a6cafe8cd07505def709e4107bebf2668f69c9d0.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/8e4d86c2e516177a39c35c48573a2872600f6cba.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/e6a5a87192d252a7bd4747826436cc5e56b4e6a7.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/25c74977ffd50b07f3f109194a95769e1fd0ff37.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/9e98e181b9f5ed801bc41e041e97c8532ee4dcfb.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/8de6fcbae80bb5ec2fe4ed231172621368a12dc8.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/05272b4ad323794fa51be26443de3f096e2a47a0.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/230b626f441ebbc31815def31b8126da45f7c6e7.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/c964e523b769e59dfb08daa40b72e96b27ebef1b.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/f694a4528e5a31a2545a108e961c5cb6041eac2e.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/1325e8e6f0a47324ad1e0393d14f4957848a232e.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/3b5843127e68aea23c23355bd62935b619e5b550.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/3b77c8d0c89b4c796d72dd74491438093e36df1b.mp4",
+    "https://js6cl9vztfiln5zt.public.blob.vercel-storage.com/sanity/814abd2d0b8f07bd85ca33dd82172c37f8e66df4.mp4"
+  ]
+}
