@@ -1,0 +1,1 @@
+Apply these files over your current working Arc repo. This patch removes the Refresh tape from the homepage carousel, changes the homepage tape labels/descriptions to the AP Lang 6-section structure, and updates the MakeReign next-link to skip Refresh.
