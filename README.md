@@ -1,4 +1,4 @@
-# ARC capture — GitHub Pages reference (v2)
+# ARC capture — GitHub Pages reference (v3)
 
 Original creative work and website: Arc Marumo, https://www.arcmarumo.com/.
 This is a static conversion of the supplied second browser capture, not an official Arc site, the original source repository, or a license to publish the original work. Keep it local for reference unless you have the rights to publish its content, assets and code.
@@ -24,3 +24,7 @@ Copy the extracted contents into the repository root, not an extra enclosing fol
 All bundled JS files pass node --check. All ten static route files and mapped local asset paths exist. The six MP4 files cover complete recorded byte ranges. Browser navigation was blocked by the execution environment, so actual rendered WebGL, hydration, project navigation and GitHub deployment remain unverified. This is a best-effort port, not a guarantee of pixel-identical functionality.
 
 See `capture-status.json` for the captured route and video inventory.
+
+## V3 startup correction
+
+Normalized Turbopack chunk registration and lookup keys to the same repository-prefixed URL pathname, including absolute URLs assigned by archive-compat.js and relative script URLs in the HTML. Added startup error diagnostics after 30 seconds and a file:// warning. This repairs a concrete mismatch in the captured compiled loader; actual browser rendering remains unverified in this environment.
