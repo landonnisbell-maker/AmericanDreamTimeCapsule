@@ -100,3 +100,9 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 .vhs-logo-meta>.rv {flex:0 0 auto;}
 .vhs-logo-meta>.rv:last-child {margin-left:auto;text-align:right;}
 
+
+/* V9.10 — one-time thesis reading glow. No layout or font changes. */
+.pj-intro[aria-label="The Argument"] .dtc-thesis-word{display:inline;color:inherit;text-shadow:none;}
+.pj-intro[aria-label="The Argument"] .dtc-thesis-wave.is-ready .dtc-thesis-word{animation:dtc-thesis-reading-glow 1050ms ease-in-out var(--dtc-word-delay,0ms) 1 both;}
+@keyframes dtc-thesis-reading-glow{0%,100%{color:inherit;text-shadow:none;}45%{color:#fff0ff;text-shadow:0 0 4px #d9b5ff,0 0 11px #aa73ea,0 0 20px #8f59cf80;}}
+@media(prefers-reduced-motion:reduce){.pj-intro[aria-label="The Argument"] .dtc-thesis-wave.is-ready .dtc-thesis-word{animation:none!important;}}
