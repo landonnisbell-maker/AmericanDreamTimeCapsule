@@ -1,0 +1,9 @@
+DTC V9.9.2 — REAL FONT PATCH
+
+1. Extract this patch into AmericanDreamTimeCapsule, replacing the stylesheet.
+2. Open your existing adine-kirnberg.zip. Double-click Adine Kirnberg.ttf, then Install (or Install for all users). Restart Chrome. The website will use that installed font on this computer.
+3. If you have permission from the author to publish the font, create media/fonts in the repository and copy your original Adine Kirnberg.ttf into it, renaming the copy Adine-Kirnberg.ttf. Do not modify the font itself. Then the website can load it on other devices. The font file is not included in this patch. The included font license prohibits publishing without written permission; GitHub Pages can expose assets publicly, even when intended for a school project.
+4. Commit/push the updated CSS (and the font only if authorized). Reload the homepage with DevTools > Network > Disable cache checked, then open The Argument.
+
+CSS path: _next/static/immutable/chunks/24l721ux8dkx7.css
+Only the Argument thesis and its static fallback receive the font. No image-based lettering remains. Header spacing and other layout rules preserved.
