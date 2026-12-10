@@ -1,0 +1,1 @@
+V9.4 — Argument dossier UI. Extract into repository root and replace matching files. Requires V9.2 or later. Restores the V9.2 page HTML to remove the V9.3 unscoped styles. Shared CSS and renderer changes apply only to The Argument; no changes to route data, CRT effects, carousel, covers or thesis wording. Three index buttons jump to the claim panels.
