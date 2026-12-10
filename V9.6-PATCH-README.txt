@@ -1,0 +1,3 @@
+V9.6 / Argument purple typography and visible scroll guide
+Extract over V9.5 or V9.4. Commit and push.
+Changes the shared interactive CSS and renderer, scoped to Record 02, and all eight Argument graphics. No navigation or CRT changes.
