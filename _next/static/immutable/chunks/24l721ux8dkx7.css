@@ -106,3 +106,6 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 .pj-intro[aria-label="The Argument"] .dtc-thesis-wave.is-ready .dtc-thesis-word{animation:dtc-thesis-reading-glow 1050ms ease-in-out var(--dtc-word-delay,0ms) 1 both;}
 @keyframes dtc-thesis-reading-glow{0%,100%{color:inherit;text-shadow:none;}45%{color:#fff0ff;text-shadow:0 0 4px #d9b5ff,0 0 11px #aa73ea,0 0 20px #8f59cf80;}}
 @media(prefers-reduced-motion:reduce){.pj-intro[aria-label="The Argument"] .dtc-thesis-wave.is-ready .dtc-thesis-word{animation:none!important;}}
+
+/* DTC V9.12 — Profile-only initial scroll preview. The reel measures its own height and retains the original loop and physics. */
+.vhs-about-loop > .vhs-about-pair:last-child {margin-top:calc(-120 * var(--u));}
