@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Love+Light&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playball:wght@400&display=swap");
 .neuemontreal_705b3d90-module__U6r8ya__className{font-family:neueMontreal,neueMontreal Fallback}.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:"neueMontreal", "neueMontreal Fallback"}
 .mono_1ff2e079-module__Y1-KXq__className{font-family:mono,mono Fallback}.mono_1ff2e079-module__Y1-KXq__variable{--font-mono:"mono", "mono Fallback"}
 .display_877b2927-module__pMBHAq__className{font-family:display,display Fallback}.display_877b2927-module__pMBHAq__variable{--font-display:"display", "display Fallback"}
@@ -73,24 +73,24 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 @media(max-width:1024px){.dtc-scroll-guide-desktop{display:none}.dtc-scroll-guide-mobile{display:inline}.dtc-scroll-guide-arrow{transform:rotate(90deg)}.pj-intro[aria-label="The Argument"] .pj-summary{font-size:clamp(19px,3.2vw,28px);line-height:1.45}}
 @media(min-width:1025px) and (max-height:650px){.dtc-scroll-guide{font-size:11px}.pj-intro[aria-label="The Argument"] .pj-summary{font-size:clamp(16px,2.65vh,20px);line-height:1.3}}
 
-/* DTC V9.7 — Love Light, exclusively for Record 02 thesis. */
+/* DTC V9.8 — Playball, exclusively for Record 02 thesis. */
 .pj-intro[aria-label="The Argument"] .pj-summary,
 .pj-intro[aria-label="The Argument"] .pj-summary .rv-i {
-  font-family: "Love Light", Georgia, "Times New Roman", serif !important;
+  font-family: "Playball", Georgia, "Times New Roman", serif !important;
   font-style: normal !important;
   font-weight: 400;
   letter-spacing: .012em;
-  -webkit-text-stroke: .18px currentColor;
+  -webkit-text-stroke: .08px currentColor;
   font-synthesis: none;
 }
 .pj-intro[aria-label="The Argument"] .pj-summary {
-  font-size: clamp(26px, 3.65vh, 42px);
+  font-size: clamp(24px, 3.25vh, 36px);
   line-height: 1.24;
 }
 @media (max-width: 1024px) {
-  .pj-intro[aria-label="The Argument"] .pj-summary {font-size: clamp(26px, 4.5vw, 38px); line-height: 1.32;}
+  .pj-intro[aria-label="The Argument"] .pj-summary {font-size: clamp(24px, 4.1vw, 34px); line-height: 1.32;}
 }
 @media (min-width: 1025px) and (max-height: 650px) {
-  .pj-intro[aria-label="The Argument"] .pj-summary {font-size: clamp(20px, 3.2vh, 26px); line-height: 1.22;}
+  .pj-intro[aria-label="The Argument"] .pj-summary {font-size: clamp(19px, 2.9vh, 24px); line-height: 1.22;}
 }
-.arc-static .argument-thesis {font-family: "Love Light", Georgia, serif !important; font-style: normal !important; font-weight: 400; font-size: clamp(26px, 3vw, 42px) !important; line-height: 1.32 !important;}
+.arc-static .argument-thesis {font-family: "Playball", Georgia, serif !important; font-style: normal !important; font-weight: 400; font-size: clamp(24px, 2.8vw, 36px) !important; line-height: 1.32 !important;}
