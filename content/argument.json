@@ -1,6 +1,6 @@
 {
   "title": "The Argument",
-  "client": "Working Thesis",
+  "client": "Gabe Newell",
   "year": 2026,
   "services": [
     "Record 02 / 06",
@@ -18,7 +18,7 @@
       "src": "/media/argument-timeline/01.webp",
       "width": 1200,
       "height": 900,
-      "alt": "Placeholder: Thesis statement"
+      "alt": "Central thesis: risk, service and an unconventional journey"
     },
     {
       "kind": "image",
@@ -145,7 +145,7 @@
   "next": {
     "slug": "makereign-academy",
     "title": "The Artifacts",
-    "discipline": "Evidence \u2022 objects",
+    "discipline": "Evidence • objects",
     "sleeve": "https://cdn.sanity.io/images/ngr7c3v4/production/2c6d662d3a03cc811f4c4181f3752181cb1cdb05-762x1150.webp?w=1200&auto=format",
     "photo": "https://cdn.sanity.io/images/ngr7c3v4/production/6fa2e1578133dc3030a9886a9b2cb1030bac889d-1400x1050.webp?w=2400&auto=format"
   }
