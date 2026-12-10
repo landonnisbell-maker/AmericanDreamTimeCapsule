@@ -1,0 +1,6 @@
+V9.18 - Standalone Projects Page
+Install over V9.17. Extract into repository root and overwrite. Commit and push.
+No cleanup or deletion is required.
+New route: projects/index.html. Links from the three shared interactive header renderers and static fallbacks point to this route. The Projects page uses normal document navigation (not the captured Next.js transition). Other existing tape navigation is unchanged.
+Four project cards: Beta Club and Leonardo share the real photographs of the state-winning diorama, but use differently curated galleries. Byzantine links to the live site; its thumbnail is an existing portal concept illustration, not a screenshot. Digital Time Capsule opens the homepage and uses a screenshot from the current project.
+All image assets are local. Gallery supports Escape, arrow keys and thumbnails. No changes to the existing tape data, artwork, profile text, font or scrolling system.
