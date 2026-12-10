@@ -1,0 +1,152 @@
+{
+  "title": "The Argument",
+  "client": "Working Thesis",
+  "year": 2026,
+  "services": [
+    "Record 02 / 06",
+    "Thesis & analysis"
+  ],
+  "results": [
+    "Draft / placeholders"
+  ],
+  "description": "Redefining the American Dream",
+  "summary": "If future Americans want to understand how the American Dream evolved during the 21st century, they should study Gabe Newell because his willingness to risk financial security, emphasis on serving consumers rather than merely accumulating wealth, and nontraditional rise from a college dropout to one of the most influential figures in the gaming industry demonstrate that success can be defined by innovation and compassion for others rather than financial prosperity alone.",
+  "url": null,
+  "slides": [
+    {
+      "kind": "image",
+      "src": "/media/argument-timeline/01.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: Thesis statement"
+    },
+    {
+      "kind": "image",
+      "src": "/media/argument-timeline/02.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: Traditional American Dream"
+    },
+    {
+      "kind": "image",
+      "src": "/media/argument-timeline/03.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: Risk and Reinvention"
+    },
+    {
+      "kind": "image",
+      "src": "/media/argument-timeline/04.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: Service Beyond Wealth"
+    },
+    {
+      "kind": "image",
+      "src": "/media/argument-timeline/05.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: An Unconventional Journey"
+    },
+    {
+      "kind": "image",
+      "src": "/media/argument-timeline/06.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: The Contradiction of Success"
+    },
+    {
+      "kind": "image",
+      "src": "/media/argument-timeline/07.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: Beyond Financial Prosperity"
+    },
+    {
+      "kind": "image",
+      "src": "/media/argument-timeline/08.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: Historical significance"
+    }
+  ],
+  "sections": [
+    {
+      "at": 1,
+      "key": "argument-02",
+      "label": "01 / CONTEXT",
+      "lead": "What Is the American Dream?",
+      "body": [
+        "[Placeholder: explain the traditional definition of the American Dream, including education, financial success, job security, and upward mobility.]",
+        "[Source citation to be added.]"
+      ]
+    },
+    {
+      "at": 2,
+      "key": "argument-03",
+      "label": "02 / CLAIM I",
+      "lead": "Risk and Reinvention",
+      "body": [
+        "[Placeholder: show how Newell left the financial security of Microsoft, took a professional risk, and challenged the conventional path to success.]",
+        "[Source citation to be added.]"
+      ]
+    },
+    {
+      "at": 3,
+      "key": "argument-04",
+      "label": "03 / CLAIM II",
+      "lead": "Service Beyond Wealth",
+      "body": [
+        "[Placeholder: explain how Newell emphasized serving consumers and creating value rather than pursuing wealth alone.]",
+        "[Source citation to be added.]"
+      ]
+    },
+    {
+      "at": 4,
+      "key": "argument-05",
+      "label": "04 / CLAIM III",
+      "lead": "An Unconventional Journey",
+      "body": [
+        "[Placeholder: analyze how his path from college dropout to industry leader redefines what achievement can look like.]",
+        "[Source citation to be added.]"
+      ]
+    },
+    {
+      "at": 5,
+      "key": "argument-06",
+      "label": "05 / COUNTERARGUMENT",
+      "lead": "The Contradiction of Success",
+      "body": [
+        "[Placeholder: consider the ways Newell's wealth, opportunity, and market power complicate the idea that he rejected the traditional American Dream.]",
+        "[Source citation to be added.]"
+      ]
+    },
+    {
+      "at": 6,
+      "key": "argument-07",
+      "label": "06 / RESPONSE",
+      "lead": "Beyond Financial Prosperity",
+      "body": [
+        "[Placeholder: respond to the counterargument by explaining why wealth does not have to be the sole measure of success.]",
+        "[Source citation to be added.]"
+      ]
+    },
+    {
+      "at": 7,
+      "key": "argument-08",
+      "label": "07 / SO WHAT?",
+      "lead": "A Dream Reimagined",
+      "body": [
+        "[Placeholder: explain why future historians should study Gabe Newell to understand how American ideas of success evolved.]",
+        "[Source citation to be added.]"
+      ]
+    }
+  ],
+  "next": {
+    "slug": "makereign-academy",
+    "title": "The Artifacts",
+    "discipline": "Evidence \u2022 objects",
+    "sleeve": "https://cdn.sanity.io/images/ngr7c3v4/production/2c6d662d3a03cc811f4c4181f3752181cb1cdb05-762x1150.webp?w=1200&auto=format",
+    "photo": "https://cdn.sanity.io/images/ngr7c3v4/production/6fa2e1578133dc3030a9886a9b2cb1030bac889d-1400x1050.webp?w=2400&auto=format"
+  }
+}
