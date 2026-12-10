@@ -1,0 +1,135 @@
+{
+  "title": "The Subject",
+  "client": "Gabe Newell",
+  "year": 2026,
+  "services": [
+    "Record 01 / 06",
+    "Identity & history"
+  ],
+  "results": [
+    "Draft / placeholders"
+  ],
+  "description": "Gabe Newell",
+  "summary": "[Placeholder: introduce the subject, explain why he matters, and establish the purpose of the investigation.]",
+  "url": null,
+  "slides": [
+    {
+      "kind": "image",
+      "src": "/media/subject-timeline/01.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: Portrait of the subject"
+    },
+    {
+      "kind": "image",
+      "src": "/media/subject-timeline/02.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: Early life / Harvard"
+    },
+    {
+      "kind": "image",
+      "src": "/media/subject-timeline/03.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: Microsoft / early computing"
+    },
+    {
+      "kind": "image",
+      "src": "/media/subject-timeline/04.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: Founding of Valve"
+    },
+    {
+      "kind": "image",
+      "src": "/media/subject-timeline/05.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: Half-Life / 1998"
+    },
+    {
+      "kind": "image",
+      "src": "/media/subject-timeline/06.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: Steam / gaming hardware"
+    },
+    {
+      "kind": "image",
+      "src": "/media/subject-timeline/07.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Placeholder: Interview / historical legacy"
+    }
+  ],
+  "sections": [
+    {
+      "at": 1,
+      "key": "timeline-02",
+      "label": "1962 – EARLY 1980s",
+      "lead": "The Beginning",
+      "body": [
+        "[Placeholder: early life, education, interests and the conventional path he was expected to follow.]",
+        "[Source citation to be added.]"
+      ]
+    },
+    {
+      "at": 2,
+      "key": "timeline-03",
+      "label": "1983 – 1996",
+      "lead": "The Microsoft Years",
+      "body": [
+        "[Placeholder: career experience, financial security, opportunities and skills that prepared him for entrepreneurship.]",
+        "[Source citation to be added.]"
+      ]
+    },
+    {
+      "at": 3,
+      "key": "timeline-04",
+      "label": "1996",
+      "lead": "The Leap of Faith",
+      "body": [
+        "[Placeholder: departure from Microsoft, co-founding Valve, the risks involved and his motivations.]",
+        "[Source citation to be added.]"
+      ]
+    },
+    {
+      "at": 4,
+      "key": "timeline-05",
+      "label": "1998",
+      "lead": "The Breakthrough",
+      "body": [
+        "[Placeholder: the release of Half-Life, the obstacles behind its development and why this turning point mattered.]",
+        "[Source citation to be added.]"
+      ]
+    },
+    {
+      "at": 5,
+      "key": "timeline-06",
+      "label": "2003 – 2022",
+      "lead": "Beyond Game Development",
+      "body": [
+        "[Placeholder: digital distribution, technological innovations, and their impact on consumers, developers and the industry.]",
+        "[Source citation to be added.]"
+      ]
+    },
+    {
+      "at": 6,
+      "key": "timeline-07",
+      "label": "2026 / ARCHIVE CUTOFF",
+      "lead": "Redefining Success",
+      "body": [
+        "[Placeholder: his philosophy, the impact of his choices, and how his story challenges conventional definitions of success. Transition to the argument.]",
+        "[Source citation to be added.]"
+      ]
+    }
+  ],
+  "next": {
+    "slug": "depthfirst",
+    "title": "The Argument",
+    "discipline": "Thesis • Analysis",
+    "sleeve": "https://cdn.sanity.io/images/ngr7c3v4/production/0b6a9d47b94e751d049df2b3f31706402e30836b-762x1150.webp?w=1200&auto=format",
+    "photo": "https://cdn.sanity.io/images/ngr7c3v4/production/1e785abc6ea263ada196e99147894f934cb711d3-1400x1050.webp?w=2400&auto=format"
+  }
+}
