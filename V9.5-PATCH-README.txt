@@ -1,0 +1,10 @@
+ARC V9.5 — Argument Polish Patch
+
+Updates only:
+- work/depthfirst/index.html
+
+Changes:
+- Gives the thesis a more elegant, slightly cursive presentation using a Gabriola/Palatino fallback stack.
+- Adds a visible scroll cue with a line and arrow so users know more content exists to the right.
+- Keeps the existing CRT, curve, and rendering behavior intact.
+- Also improves the fallback thesis typography.
