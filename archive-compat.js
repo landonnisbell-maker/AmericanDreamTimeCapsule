@@ -12,7 +12,7 @@ if(/\/(?:aafe13344bef70fc|5d18c82ce29be22e|_vercel)\//.test(p))return local('emp
 if(own&&p==='/_next/image'){let orig=u.searchParams.get('url');if(orig){let z=new URL(orig,'https://www.arcmarumo.com');let found=map[orig]||map[z.hostname+z.pathname]||map[z.pathname];return found?local(found):z.href}}
 if(own&&/\.mp4$/i.test(p))return 'https://www.arcmarumo.com'+p+u.search;
 if(own&&p.startsWith('/_next/static/immutable/media/'))return 'https://www.arcmarumo.com'+p;
-if(own&&/^\/(?:_next\/static|brand|about)\//.test(p))return local(p.slice(1))+u.search;
+if(own&&/^\/(?:_next\/static|brand|about|projects\/media)\//.test(p))return local(p.slice(1))+u.search;
 return v}
 window.ARC_REWRITE=rewrite;
 const attr=Element.prototype.setAttribute;Element.prototype.setAttribute=function(k,v){if(['src','poster','href'].includes(k.toLowerCase())&&(this.tagName!=='A'||k!=='href'))v=rewrite(v);if(k.toLowerCase()==='srcset')v=String(v).split(',').map(x=>x.trim().replace(/^\S+/,rewrite)).join(', ');return attr.call(this,k,v)};
@@ -30,4 +30,4 @@ window.addEventListener('load',()=>{const run=()=>{for(const p of Object.keys(fl
 
 ;(()=>{const entries=[];window.DTC_ERRORS=entries;const add=(kind,args)=>{entries.push({kind,time:new Date().toISOString(),message:Array.from(args,x=>x instanceof Error?x.stack||x.message:String(x)).join(" ")});if(entries.length>30)entries.shift()};const orig=console.error;console.error=function(...args){add("console.error",args);return orig.apply(this,args)};window.addEventListener("error",e=>{if(e.error||e.message)add("error",[e.error||e.message])});window.addEventListener("unhandledrejection",e=>add("rejection",[e.reason]));})();
 
-;(()=>{document.addEventListener("click",e=>{const a=e.target.closest?.("a[href]");if(!a||a.textContent.trim().toUpperCase()!=="PROJECTS"||!a.closest("nav,.arc-static,#arc-static-fallback"))return;if(e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();e.stopImmediatePropagation();location.assign((window.ARC_BASE||"")+"/projects/");},true);})();
+;(()=>{document.addEventListener("click",e=>{const a=e.target.closest?.("a[href]");if(!a||a.textContent.trim().toUpperCase()!=="PROJECTS"||!a.closest("nav,.arc-static,#arc-static-fallback"))return;if(e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();e.stopImmediatePropagation();if(location.pathname.replace(/\/index\.html$/,"/").replace(/\/$/,"")!==(window.ARC_BASE||"")+"/projects")location.assign((window.ARC_BASE||"")+"/projects/");},true);})();
