@@ -18,3 +18,14 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 .pj-track:has(>.pj-intro[aria-label="The Subject"]) .pj-meta dt{color:var(--dtc-blue)}
 .pj-track:has(>.pj-intro[aria-label="The Subject"]) .pj-copy-body:last-child{color:var(--dtc-blue);font-size:clamp(12px,calc(15 * var(--u)),15px)}
 @media(min-width:1025px){.pj-track:has(>.pj-intro[aria-label="The Subject"]) .pj-story{top:auto;bottom:calc(var(--pj-bottom) + 6vh);gap:clamp(12px,2vh,30px)}}
+
+/* DTC Record 02 — Argument only */
+.pj-track:has(>.pj-intro[aria-label="The Argument"]) .pj-meta dt,
+.pj-track:has(>.pj-intro[aria-label="The Argument"]) .pj-copy-label {color:#d29c64}
+.pj-intro[aria-label="The Argument"] .pj-summary {font-family:Georgia,"Times New Roman",serif;font-size:clamp(18px,2.05vh,29px);line-height:1.38;letter-spacing:0;text-transform:none;color:#e5bd92;max-width:100%;overflow-wrap:break-word;text-shadow:none}
+.pj-intro[aria-label="The Argument"] .pj-summary .rv-i {display:block;white-space:normal;color:inherit;text-transform:none}
+.pj-intro[aria-label="The Argument"] .pj-headline {font-size:clamp(28px,4.2vh,48px)}
+.pj-track:has(>.pj-intro[aria-label="The Argument"]) .pj-copy {justify-content:center;gap:clamp(14px,2.5vh,40px)}
+.pj-track:has(>.pj-intro[aria-label="The Argument"]) .pj-copy-body {text-transform:none;font-size:clamp(14px,calc(21 * var(--u)),20px);line-height:1.45;letter-spacing:0}
+@media(min-width:1025px){.pj-intro[aria-label="The Argument"] {width:calc(55cqw - var(--margin))}.pj-intro[aria-label="The Argument"] .pj-meta {gap:calc(14 * var(--u)) 0}.pj-intro[aria-label="The Argument"] .pj-story {top:auto;bottom:calc(var(--pj-bottom) + 6vh);gap:clamp(12px,2vh,25px);padding-right:24px;box-sizing:border-box}}
+@media(max-width:1024px){.pj-intro[aria-label="The Argument"] .pj-summary {font-size:clamp(18px,3vw,26px)}}
