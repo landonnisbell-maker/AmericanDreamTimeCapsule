@@ -3,7 +3,6 @@
   "resources": 278,
   "routes": [
     ".",
-    "news-watch",
     "profile",
     "work/depthfirst",
     "work/scza",
