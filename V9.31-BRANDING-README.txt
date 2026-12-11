@@ -1,0 +1,4 @@
+V9.31 — DTC branding and clean URLs
+Extract into repository root, overwrite, commit and push.
+Native route trees, saved navigation/flight data, titles and share metadata are updated. Old work URLs redirect to new ones. No cleanup needed. Existing CRT renderer, styles and hover patch retained.
+New routes: /work/subject/, /work/argument/, /work/artifacts/, /work/gatsby-files/, /work/sources/, /work/reflection/
