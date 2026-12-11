@@ -114,3 +114,38 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 @media (min-width:1025px){.vhs-nav{left:calc(75cqw - 2 * var(--u));right:var(--margin);justify-content:space-between;gap:0}.vhs-nav>.vhs-nav-projects{margin-left:auto;text-align:right}}
 @media (min-width:701px) and (max-width:1024px){.vhs-nav{justify-content:space-between}.vhs-nav>.vhs-nav-projects{margin-left:auto;text-align:right}}
 @media (max-width:700px){.vhs-home{right:calc(var(--margin) + 15 * (1ch - .04em) + 16px + 24px)}}
+
+
+/* V9.22 — native CRT evidence archive. Scoped to Record 03. */
+.dtc-art-view{--artifact-gold:#bfa45c;--artifact-light:#e3d3a3;position:absolute;inset:0;z-index:1;overflow:hidden;isolation:isolate;letter-spacing:0;cursor:default;}
+.dtc-art-shell{position:absolute;left:calc(var(--margin) + 1.1cqw);right:calc(var(--margin) + 1.1cqw);top:calc(122 * var(--u) + var(--pad-y));bottom:calc(99 * var(--u) + var(--pad-y));display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:clamp(8px,1.8cqh,21px);color:#e5e2db;font-family:var(--font-mono),monospace;font-size:var(--type-s);}
+.dtc-art-kicker,.dtc-art-hint{display:flex;justify-content:space-between;gap:12px;color:var(--artifact-gold);font-size:var(--type-s);line-height:1.3;}
+.dtc-art-status{color:#999;}
+.dtc-art-content{display:grid;grid-template-columns:1.06fr 1fr;gap:clamp(20px,3.3cqw,62px);min-height:0;align-items:stretch;animation:dtc-art-switch .48s cubic-bezier(.16,1,.3,1) both;}
+.dtc-art-frame{margin:0;min-width:0;min-height:0;border:1px solid #bfa45c88;background-color:#20201d;background-image:linear-gradient(#bfa45c0a 1px,transparent 1px),linear-gradient(90deg,#bfa45c0a 1px,transparent 1px);background-size:24px 24px;display:grid;grid-template-rows:minmax(0,1fr) auto;padding:clamp(10px,1.2cqw,22px);gap:clamp(8px,1.4cqh,15px);}
+.dtc-art-media{min-width:0;min-height:0;position:relative;display:grid;place-items:center;background:#151515;border:1px solid #bfa45c66;overflow:hidden;}
+.dtc-art-media:has(.dtc-art-placeholder):before,.dtc-art-media:has(.dtc-art-placeholder):after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom right,transparent calc(50% - .5px),#bfa45c33 50%,transparent calc(50% + .5px));pointer-events:none;}
+.dtc-art-media:has(.dtc-art-placeholder):after{transform:scaleX(-1);}
+.dtc-art-media img{display:block;width:100%;height:100%;object-fit:contain;}
+.dtc-art-placeholder{position:relative;z-index:1;padding:clamp(12px,2.2cqh,25px) clamp(15px,2cqw,40px);border:1px solid #bfa45c88;background:#20201d;color:var(--artifact-light);text-align:center;line-height:1.4;font-size:clamp(12px,1.2cqw,21px);}
+.dtc-art-placeholder small{display:block;margin-top:6px;font-size:.62em;color:#bfa45caa;}
+.dtc-art-frame figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;color:var(--artifact-gold);line-height:1.25;}
+.dtc-art-frame figcaption span+span{color:#c4c0b7;text-transform:none;}
+.dtc-art-copy{min-height:0;min-width:0;overflow:auto;scrollbar-width:thin;scrollbar-color:#bfa45c55 transparent;touch-action:pan-y;padding:clamp(8px,1.4cqh,18px) 3px 6px;align-self:stretch;display:block;}
+.dtc-art-tag,.dtc-art-copy h2{color:var(--artifact-gold);font-family:var(--font-mono),monospace;font-size:var(--type-s);font-weight:500;line-height:1.3;}
+.dtc-art-tag{margin:0 0 10px;}
+.dtc-art-copy h1{font-family:var(--font-display),Georgia,serif;font-weight:400;text-transform:none;letter-spacing:-.02em;line-height:1.12;font-size:clamp(26px,3.0cqw,58px);margin:0 0 clamp(10px,2cqh,20px);}
+.dtc-art-rule{height:1px;background:#bfa45c55;margin-bottom:clamp(12px,2cqh,22px);}
+.dtc-art-copy h2{margin:0 0 7px;}
+.dtc-art-body{font-size:clamp(12px,1.03cqw,19px);line-height:1.6;text-transform:none;color:#ddd8cd;margin:0 0 clamp(14px,2.6cqh,28px);}
+.dtc-art-source{font-size:var(--type-s);color:#bfa45c;line-height:1.35;text-transform:none;margin:0;}
+.dtc-art-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(4px,.7cqw,12px);}
+.dtc-art-view .dtc-art-tabs button{display:flex;align-items:center;justify-content:center;gap:.6em;border:1px solid #bfa45c44;padding:clamp(9px,1.5cqh,18px) 4px;background:#191917;color:#aaa;line-height:1.2;font-size:clamp(10px,.83cqw,15px);white-space:normal;transition:background .2s,color .2s,border-color .2s;cursor:pointer;}
+.dtc-art-view .dtc-art-tabs button[aria-pressed=true]{background:#bfa45c22;border-color:#bfa45c;color:#e3d3a3;box-shadow:inset 0 -2px #bfa45c;}
+.dtc-art-view .dtc-art-tabs button:hover,.dtc-art-view .dtc-art-tabs button:focus-visible{color:#f2e5c2;border-color:#e3d3a3;outline:none;}
+.dtc-art-number{color:var(--artifact-gold);}
+.dtc-art-hint{color:#999;font-size:clamp(9px,.75cqw,13px);border-top:1px dashed #bfa45c44;padding-top:9px;}
+@keyframes dtc-art-switch{0%{opacity:.35;transform:translateY(5px);filter:brightness(1.45);}30%{opacity:.85;filter:brightness(1.12);}100%{opacity:1;transform:none;filter:none;}}
+@media(max-width:900px){.dtc-art-shell{top:calc(95px + var(--pad-y));bottom:calc(58px + var(--pad-y));left:var(--margin);right:var(--margin);grid-template-rows:auto minmax(0,1fr) auto auto;gap:9px;}.dtc-art-content{grid-template-columns:1fr 1fr;gap:16px;}.dtc-art-copy h1{font-size:clamp(22px,3.4cqw,35px);}.dtc-art-body{font-size:12px;line-height:1.4;margin-bottom:12px;}.dtc-art-frame figcaption{font-size:10px;}.dtc-art-status{display:none;}}
+@media(max-width:700px){.dtc-art-shell{top:calc(70px + var(--pad-y));bottom:calc(45px + var(--pad-y));}.dtc-art-content{grid-template-columns:1fr;grid-template-rows:minmax(85px,.75fr) minmax(0,1.25fr);gap:8px;}.dtc-art-frame{padding:7px;gap:4px;}.dtc-art-copy{padding-top:2px;}.dtc-art-copy h1{font-size:24px;margin:0 0 8px;}.dtc-art-tag{margin-bottom:4px;}.dtc-art-rule{margin-bottom:8px;}.dtc-art-copy h2{font-size:10px;}.dtc-art-body{font-size:12px;}.dtc-art-tabs{grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;}.dtc-art-view .dtc-art-tabs button{flex-direction:column;gap:3px;font-size:9px;padding:7px 2px;}.dtc-art-hint{font-size:9px;padding-top:4px;}.dtc-art-placeholder{padding:8px 12px;}}
+@media(prefers-reduced-motion:reduce){.dtc-art-content{animation:none}.dtc-art-view .dtc-art-tabs button{transition:none}}
