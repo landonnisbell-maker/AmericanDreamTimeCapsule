@@ -197,9 +197,8 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 }
 
 /* V9.27 — Reflection only; original CRT, ProjectChrome and routing retained. */
+.vhs.pj:has(.dtc-ref-view){background:#0b0b0c;}
 .dtc-ref-view{position:absolute;inset:0;z-index:1;overflow:hidden;isolation:isolate;cursor:default;letter-spacing:0;--ref-gold:#b5a34b;--ref-champagne:#e2d4a7;--ref-ink:#e8e3d6;}
-.dtc-ref-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 53%,#b5a34b22 0%,#80712e12 40%,transparent 75%),radial-gradient(ellipse at 50% 100%,#9b87381a,transparent 58%);animation:dtc-ref-breathe 10s ease-in-out infinite;}
-@keyframes dtc-ref-breathe{0%,100%{opacity:.45;transform:scale(1)}50%{opacity:.95;transform:scale(1.045)}}
 .dtc-ref-shell{position:absolute;left:calc(var(--margin) + 1.1cqw);right:calc(var(--margin) + 1.1cqw);top:calc(122 * var(--u) + var(--pad-y));bottom:calc(99 * var(--u) + var(--pad-y));display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:clamp(8px,1.6cqh,18px);font-family:var(--font-mono),monospace;font-size:var(--type-s);color:var(--ref-ink);text-align:center;}
 .dtc-ref-kicker{color:var(--ref-gold);letter-spacing:.12em;line-height:1.4;}
 .dtc-ref-scroll{position:relative;min-height:0;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;touch-action:pan-y;outline:none;}.dtc-ref-scroll::-webkit-scrollbar{display:none;}.dtc-ref-scroll:focus-visible{outline:1px dashed #b5a34b66;outline-offset:2px;}
@@ -215,4 +214,26 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 .dtc-ref-closing h1{font-style:normal;}.dtc-ref-final-line{font-family:var(--font-display),Georgia,serif;font-size:clamp(20px,min(2.9cqw,4.5cqh),48px);font-style:italic;text-transform:none;color:#c4b47a;line-height:1.2;margin:0;}.dtc-ref-credits{display:flex;flex-direction:column;gap:7px;font-size:var(--type-s);color:#b5aa91;letter-spacing:.08em;line-height:1.4;}.dtc-ref-credits p{margin:0;}.dtc-ref-eject{display:inline-block;border:1px solid #b5a34b88;padding:12px 23px;color:var(--ref-champagne);background:#b5a34b0a;text-decoration:none;transition:background .2s,border-color .2s;}.dtc-ref-eject:hover,.dtc-ref-eject:focus-visible{background:#b5a34b22;border-color:var(--ref-champagne);}
 @media(max-width:900px){.dtc-ref-shell{top:calc(95px + var(--pad-y));bottom:calc(58px + var(--pad-y));left:var(--margin);right:var(--margin);gap:9px;}.dtc-ref-stop{padding-inline:18px;}}
 @media(max-width:700px){.dtc-ref-shell{top:calc(70px + var(--pad-y));bottom:calc(45px + var(--pad-y));}.dtc-ref-prompt,.dtc-ref-closing h1{font-size:clamp(26px,7.3vw,40px);}.dtc-ref-response{min-height:110px;}.dtc-ref-composition,.dtc-ref-closing{gap:15px;}.dtc-ref-kicker,.dtc-ref-number{font-size:10px;letter-spacing:.05em;}.dtc-ref-progress{right:1px;}}
-@media(prefers-reduced-motion:reduce){.dtc-ref-glow,.dtc-ref-arrow{animation:none;}.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-word{animation:none;opacity:1;}.dtc-ref-composition,.dtc-ref-closing,.dtc-ref-progress i{transition:none;}}
+@media(prefers-reduced-motion:reduce){.dtc-ref-arrow{animation:none;}.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-word{animation:none;opacity:1;}.dtc-ref-composition,.dtc-ref-closing,.dtc-ref-progress i{transition:none;}}
+
+/* V9.28 — Reflection-only finishing pass. */
+/* Preserve the one-shot entrance; illuminate headings word by word indefinitely afterwards. */
+.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-prompt .dtc-ref-word,
+.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-closing h1 .dtc-ref-word,
+.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-final-line .dtc-ref-word{
+ animation:dtc-ref-word-light .95s ease var(--ref-delay,0ms) 1 both,dtc-ref-heading-wave 4.6s ease-in-out var(--ref-wave-delay,2300ms) infinite;
+}
+@keyframes dtc-ref-heading-wave{0%,23%,100%{color:inherit;text-shadow:none;}9%{color:#fff5d8;text-shadow:0 0 5px #ffe7a7b0,0 0 13px #e5c66b85;}}
+.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-closing h1 .dtc-ref-word,
+.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-final-line .dtc-ref-word{
+ animation-name:dtc-ref-word-light,dtc-ref-finale-wave;animation-duration:.95s,3.6s;
+}
+@keyframes dtc-ref-finale-wave{0%,31%,100%{color:inherit;text-shadow:none;}11%{color:#fff9e5;text-shadow:0 0 5px #fff4c4,0 0 13px #f5d777db,0 0 25px #c9a846a0;}}
+/* End-align the last stop to the physical scroll limit. No trailing spacer. */
+.dtc-ref-scroll{overscroll-behavior-y:none;scroll-padding:0;padding:0;}
+.dtc-ref-end{scroll-snap-align:end;scroll-margin:0;}
+.dtc-ref-hint{height:max(30px,calc(2.5 * var(--type-s) + 5px));min-height:0;}.dtc-ref-hint:empty{visibility:hidden;}
+/* Keep the credits and closing composition in place while making Eject obvious. */
+.dtc-ref-eject{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:42px;padding:10px 24px;border:1px solid #e2d4a7b0;background:#e2d4a7;color:#18160f;font-weight:600;letter-spacing:.065em;box-shadow:0 0 12px #b5a34b22;transition:background .2s,color .2s,border-color .2s,box-shadow .2s;}
+.dtc-ref-eject::before{display:none;}.dtc-ref-eject:hover,.dtc-ref-eject:focus-visible{background:#fff2cc;color:#14120e;border-color:#fff2cc;box-shadow:0 0 16px #e2d4a766;}.dtc-ref-eject:focus-visible{outline:2px solid #fff2cc;outline-offset:4px;}.dtc-ref-eject-icon{font-size:1.25em;line-height:1;}
+@media(prefers-reduced-motion:reduce){.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-word{animation:none!important;opacity:1;}}

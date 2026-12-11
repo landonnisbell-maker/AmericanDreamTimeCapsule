@@ -1,0 +1,1 @@
+V9.28 — Reflection finishing pass. Requires V9.27. Extract into repository root and overwrite. Only the two existing shared chunks are changed; edits are scoped to Reflection. Retains all previous tape components and V9.26 hover fix.
