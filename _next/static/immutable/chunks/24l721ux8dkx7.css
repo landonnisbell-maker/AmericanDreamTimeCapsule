@@ -237,3 +237,31 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 .dtc-ref-eject{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:42px;padding:10px 24px;border:1px solid #e2d4a7b0;background:#e2d4a7;color:#18160f;font-weight:600;letter-spacing:.065em;box-shadow:0 0 12px #b5a34b22;transition:background .2s,color .2s,border-color .2s,box-shadow .2s;}
 .dtc-ref-eject::before{display:none;}.dtc-ref-eject:hover,.dtc-ref-eject:focus-visible{background:#fff2cc;color:#14120e;border-color:#fff2cc;box-shadow:0 0 16px #e2d4a766;}.dtc-ref-eject:focus-visible{outline:2px solid #fff2cc;outline-offset:4px;}.dtc-ref-eject-icon{font-size:1.25em;line-height:1;}
 @media(prefers-reduced-motion:reduce){.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-word{animation:none!important;opacity:1;}}
+
+/* V9.29 — Stable, finite hover bursts for the shared chrome and Reflection eject.
+   Never transform, clip or mask the hit target: those changes retrigger :hover. */
+.vhs.pj:has(.dtc-ref-view){background:#030304;}
+.tv:has(.dtc-ref-view) > .tv-glass{filter:brightness(.85);}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+ .vhs-head a:hover,.vhs-head button:hover,.vhs-foot a:hover,.vhs-foot button:hover,.dtc-ref-view .dtc-ref-eject:hover{
+  animation:dtc-stable-hover var(--dtc-hover-ms,360ms) step-end 1 normal none;
+ }
+ .vhs-head .vhs-logo:hover{animation:dtc-stable-logo-hover var(--dtc-hover-ms,360ms) step-end 1 normal none;}
+}
+@keyframes dtc-stable-hover{
+ 0%{text-shadow:-.13em 0 #ff2846c4,.13em 0 #2896ffc4;}
+ 17%{text-shadow:.10em -.04em #ff2846b3,-.10em .04em #2896ffb3;}
+ 34%{text-shadow:-.06em .04em #ff2846cc,.09em -.02em #2896ffcc;}
+ 50%{text-shadow:.08em 0 #ff284699,-.08em 0 #2896ff99;}
+ 67%{text-shadow:-.03em 0 #ff284680,.03em 0 #2896ff80;}
+ 84%,100%{text-shadow:inherit;}
+}
+@keyframes dtc-stable-logo-hover{
+ 0%{filter:drop-shadow(-2px 0 #ff2846bf) drop-shadow(2px 0 #2896ffbf);}
+ 24%{filter:drop-shadow(3px -1px #ff2846aa) drop-shadow(-3px 1px #2896ffaa);}
+ 48%{filter:drop-shadow(-2px 1px #ff284688) drop-shadow(2px -1px #2896ff88);}
+ 76%,100%{filter:none;}
+}
+@media(prefers-reduced-motion:reduce){
+ .vhs-head a:hover,.vhs-head button:hover,.vhs-foot a:hover,.vhs-foot button:hover,.dtc-ref-view .dtc-ref-eject:hover{animation:none;}
+}

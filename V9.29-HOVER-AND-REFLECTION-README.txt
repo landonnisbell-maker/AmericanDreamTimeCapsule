@@ -1,0 +1,1 @@
+Install over V9.28. Extract at repository root, overwrite, commit and push. CSS and archive-compat.js only. Shared chrome and Eject Tape use a stationary one-shot chromatic glitch with a randomized 260–440ms duration. Reflection base darkened to #030304 and its glass reflection gently dimmed. Existing CRT effects and routing retained.

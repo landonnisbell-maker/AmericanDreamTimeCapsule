@@ -32,3 +32,14 @@ window.addEventListener('load',()=>{const run=()=>{for(const p of Object.keys(fl
 
 
 ;(()=>{const base=(window.ARC_BASE||'')+'/projects/';const style=document.createElement('link');style.rel='stylesheet';style.href=base+'projects.css';style.id='dtc-projects-style';document.head.appendChild(style);const script=document.createElement('script');script.src=base+'projects.js';script.id='dtc-projects-gallery-script';document.head.appendChild(script);})();
+
+/* V9.29 — randomize each actual pointer entry, not descendant crossings. */
+;(()=>{
+ const selector='.vhs-head a,.vhs-head button,.vhs-foot a,.vhs-foot button,.dtc-ref-view .dtc-ref-eject';
+ document.addEventListener('pointerover',e=>{
+  if(e.pointerType==='touch'||!(e.target instanceof Element))return;
+  const el=e.target.closest(selector);
+  if(!el||(e.relatedTarget instanceof Node&&el.contains(e.relatedTarget)))return;
+  el.style.setProperty('--dtc-hover-ms',(260+Math.floor(Math.random()*181))+'ms');
+ },true);
+})();
