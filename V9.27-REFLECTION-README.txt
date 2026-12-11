@@ -1,0 +1,4 @@
+V9.27 — Native Reflection tape
+Apply over V9.26. Extract at repository root, overwrite, commit and push.
+Seven blank response strings are in dtcReflectionData in the shared JS chunk.
+The closing Eject Tape uses the existing Next client Link. Original CRT and navigation shell preserved. No cleanup needed.
