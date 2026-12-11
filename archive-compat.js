@@ -33,13 +33,28 @@ window.addEventListener('load',()=>{const run=()=>{for(const p of Object.keys(fl
 
 ;(()=>{const base=(window.ARC_BASE||'')+'/projects/';const style=document.createElement('link');style.rel='stylesheet';style.href=base+'projects.css';style.id='dtc-projects-style';document.head.appendChild(style);const script=document.createElement('script');script.src=base+'projects.js';script.id='dtc-projects-gallery-script';document.head.appendChild(script);})();
 
-/* V9.29 — randomize each actual pointer entry, not descendant crossings. */
+/* V9.30 — original-strength glitch, rendered as paint-only SVG filter frames.
+   Filters never alter the control's hit testing or layout. */
 ;(()=>{
  const selector='.vhs-head a,.vhs-head button,.vhs-foot a,.vhs-foot button,.dtc-ref-view .dtc-ref-eject';
+ const ns='http://www.w3.org/2000/svg';
+ function install(){
+  if(document.getElementById('dtc-hover-filters'))return;
+  const svg=document.createElementNS(ns,'svg');svg.id='dtc-hover-filters';svg.setAttribute('aria-hidden','true');svg.setAttribute('width','0');svg.setAttribute('height','0');svg.style.cssText='position:absolute;width:0;height:0;overflow:hidden;pointer-events:none';
+  const defs=document.createElementNS(ns,'defs');svg.appendChild(defs);
+  // Cropping a filter's output is a paint operation, unlike CSS clip-path.
+  const frames=[['left',-.055,0,-.18,-.25,1.36,1.5],['top',.07,0,-.18,0,1.36,.55],['bottom',-.035,.04,-.18,.55,1.36,.55],['right',.045,0,-.18,-.25,1.36,1.5],['settle',-.018,0,-.18,-.25,1.36,1.5]];
+  for(const [id,dx,dy,x,y,w,h] of frames){
+   const f=document.createElementNS(ns,'filter');f.id='dtc-hover-'+id;f.setAttribute('filterUnits','objectBoundingBox');f.setAttribute('primitiveUnits','objectBoundingBox');f.setAttribute('x','-25%');f.setAttribute('y','-35%');f.setAttribute('width','150%');f.setAttribute('height','170%');f.setAttribute('color-interpolation-filters','sRGB');
+   const o=document.createElementNS(ns,'feOffset');for(const [k,v] of Object.entries({in:'SourceGraphic',dx,dy,x,y,width:w,height:h}))o.setAttribute(k,String(v));f.appendChild(o);defs.appendChild(f);
+  }
+  document.body.appendChild(svg);
+ }
  document.addEventListener('pointerover',e=>{
   if(e.pointerType==='touch'||!(e.target instanceof Element))return;
   const el=e.target.closest(selector);
   if(!el||(e.relatedTarget instanceof Node&&el.contains(e.relatedTarget)))return;
+  if(document.body)install();
   el.style.setProperty('--dtc-hover-ms',(260+Math.floor(Math.random()*181))+'ms');
  },true);
 })();

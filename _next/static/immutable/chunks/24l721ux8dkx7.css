@@ -242,25 +242,20 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
    Never transform, clip or mask the hit target: those changes retrigger :hover. */
 .vhs.pj:has(.dtc-ref-view){background:#030304;}
 .tv:has(.dtc-ref-view) > .tv-glass{filter:brightness(.85);}
+/* V9.30 — full-strength channel glitch with a stationary hit target. */
 @media (hover:hover) and (prefers-reduced-motion:no-preference){
  .vhs-head a:hover,.vhs-head button:hover,.vhs-foot a:hover,.vhs-foot button:hover,.dtc-ref-view .dtc-ref-eject:hover{
-  animation:dtc-stable-hover var(--dtc-hover-ms,360ms) step-end 1 normal none;
+  animation:dtc-full-hover var(--dtc-hover-ms,360ms) step-end 1 normal none;
  }
- .vhs-head .vhs-logo:hover{animation:dtc-stable-logo-hover var(--dtc-hover-ms,360ms) step-end 1 normal none;}
+ .vhs-head .vhs-logo:hover{animation:dtc-full-hover var(--dtc-hover-ms,360ms) step-end 1 normal none;}
 }
-@keyframes dtc-stable-hover{
- 0%{text-shadow:-.13em 0 #ff2846c4,.13em 0 #2896ffc4;}
- 17%{text-shadow:.10em -.04em #ff2846b3,-.10em .04em #2896ffb3;}
- 34%{text-shadow:-.06em .04em #ff2846cc,.09em -.02em #2896ffcc;}
- 50%{text-shadow:.08em 0 #ff284699,-.08em 0 #2896ff99;}
- 67%{text-shadow:-.03em 0 #ff284680,.03em 0 #2896ff80;}
- 84%,100%{text-shadow:inherit;}
-}
-@keyframes dtc-stable-logo-hover{
- 0%{filter:drop-shadow(-2px 0 #ff2846bf) drop-shadow(2px 0 #2896ffbf);}
- 24%{filter:drop-shadow(3px -1px #ff2846aa) drop-shadow(-3px 1px #2896ffaa);}
- 48%{filter:drop-shadow(-2px 1px #ff284688) drop-shadow(2px -1px #2896ff88);}
- 76%,100%{filter:none;}
+@keyframes dtc-full-hover{
+ 0%{filter:url(#dtc-hover-left) drop-shadow(-2px 0 #ff2846c4) drop-shadow(2px 0 #2896ffc4);}
+ 17%{filter:url(#dtc-hover-top) drop-shadow(2px 0 #ff2846b3) drop-shadow(-2px 0 #2896ffb3);}
+ 34%{filter:url(#dtc-hover-bottom) opacity(.4);}
+ 50%{filter:url(#dtc-hover-right) drop-shadow(1.5px 0 #ff284699) drop-shadow(-1.5px 0 #2896ff99);}
+ 67%{filter:url(#dtc-hover-settle);}
+ 84%,100%{filter:none;}
 }
 @media(prefers-reduced-motion:reduce){
  .vhs-head a:hover,.vhs-head button:hover,.vhs-foot a:hover,.vhs-foot button:hover,.dtc-ref-view .dtc-ref-eject:hover{animation:none;}
