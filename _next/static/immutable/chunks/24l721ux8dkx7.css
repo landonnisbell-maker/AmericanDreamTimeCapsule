@@ -260,3 +260,10 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 @media(prefers-reduced-motion:reduce){
  .vhs-head a:hover,.vhs-head button:hover,.vhs-foot a:hover,.vhs-foot button:hover,.dtc-ref-view .dtc-ref-eject:hover{animation:none;}
 }
+
+/* DTC V9.35 — Record 01: finished copy and blue emphasis only */
+.pj-track:has(>.pj-intro[aria-label="The Subject"]) .dtc-subject-emphasis{font-weight:600;color:#a2d7ff;text-shadow:0 0 7px #78b8e899,0 0 18px #78b8e84d}
+.pj-track:has(>.pj-intro[aria-label="The Subject"]) .pj-copy-text{gap:clamp(10px,1.5vh,20px)}
+.pj-track:has(>.pj-intro[aria-label="The Subject"]) .dtc-subject-citations{font-size:clamp(10px,calc(13 * var(--u)),13px);line-height:1.5;color:var(--dtc-blue)}
+.pj-track:has(>.pj-intro[aria-label="The Subject"]) .dtc-subject-citations a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.pj-track:has(>.pj-intro[aria-label="The Subject"]) .dtc-subject-citations a:hover{color:#d0eaff}

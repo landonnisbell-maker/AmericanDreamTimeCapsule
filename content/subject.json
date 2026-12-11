@@ -7,10 +7,10 @@
     "Identity & history"
   ],
   "results": [
-    "Draft / placeholders"
+    "Historical profile"
   ],
   "description": "Gabe Newell",
-  "summary": "[Placeholder: introduce the subject, explain why he matters, and establish the purpose of the investigation.]",
+  "summary": "Gabe Newell is an American software developer, entrepreneur, and co-founder of Valve Corporation. From leaving Harvard to developing Windows, creating Half-Life, and establishing Steam, his career has helped reshape the gaming industry. His journey from college dropout to billionaire offers future historians a compelling perspective on how the American Dream evolved in the twenty-first century.",
   "url": null,
   "slides": [
     {
@@ -67,11 +67,21 @@
     {
       "at": 1,
       "key": "timeline-02",
-      "label": "1962 – EARLY 1980s",
+      "label": "1962 – 1983",
       "lead": "The Beginning",
       "body": [
-        "[Placeholder: early life, education, interests and the conventional path he was expected to follow.]",
-        "[Source citation to be added.]"
+        "Gabe Newell was born on November 3, 1962, in Colorado. During his high school years, he developed an interest in computer programming, although he originally envisioned becoming a doctor. “I had a lot of great teachers in high school. Physics, Calculus and English all really stand out in my memory because of the teacher,” Newell recalled in a 2017 interview with The HUB.",
+        "After graduating from Davis High School in 1980, Newell attended Harvard University. While visiting his brother, who worked at Microsoft at the time, Newell encountered Steve Ballmer, who encouraged him to begin working at the company. In 1983, Newell decided to temporarily leave Harvard to pursue this unexpected opportunity."
+      ],
+      "sources": [
+        [
+          "The HUB (2017)",
+          "https://bluedevilhub.com/2017/11/26/alumni-gabe-newell/"
+        ],
+        [
+          "PC Gamer (2025)",
+          "https://www.pcgamer.com/gaming-industry/the-young-gabe-newell-thought-i-was-going-to-be-a-doctor-until-he-ended-up-visiting-his-brother-at-microsoft-where-steve-ballmer-got-mad-and-said-if-youre-going-to-be-hanging-out-here-why-dont-you-do-something-useful/"
+        ]
       ]
     },
     {
@@ -80,8 +90,18 @@
       "label": "1983 – 1996",
       "lead": "The Microsoft Years",
       "body": [
-        "[Placeholder: career experience, financial security, opportunities and skills that prepared him for entrepreneurship.]",
-        "[Source citation to be added.]"
+        "What was initially supposed to be a brief departure from Harvard turned into a thirteen-year career at Microsoft, where Newell contributed to the development of early versions of the Windows operating system, including Windows 1.01, 1.02, and 1.03.",
+        "During his time at Microsoft, Newell accumulated considerable wealth, becoming one of the company’s so-called “Microsoft millionaires.” Despite achieving the financial security that many associate with the traditional American Dream, Newell was not content to remain on his established career path. He recognized the potential of another rapidly emerging technological industry: **video games.**"
+      ],
+      "sources": [
+        [
+          "The HUB (2017)",
+          "https://bluedevilhub.com/2017/11/26/alumni-gabe-newell/"
+        ],
+        [
+          "Forbes (2024)",
+          "https://www.forbes.com.au/covers/magazine/how-valve-founder-gabe-newell-turned-half-life-into-a-nearly-10-billion-fortune/"
+        ]
       ]
     },
     {
@@ -90,38 +110,92 @@
       "label": "1996",
       "lead": "The Leap of Faith",
       "body": [
-        "[Placeholder: departure from Microsoft, co-founding Valve, the risks involved and his motivations.]",
-        "[Source citation to be added.]"
+        "In 1996, Gabe Newell left his lucrative career at Microsoft and co-founded **Valve** with former colleague Mike Harrington. To finance the company, Harrington sold his Microsoft shares, while Newell borrowed against his own.",
+        "Rather than simply enjoying the fortune he had accumulated, Newell put his financial security at risk to pursue his own vision of innovation. **He had already achieved the traditional American Dream, yet he chose to pursue one of his own.**"
+      ],
+      "sources": [
+        [
+          "Forbes (2024)",
+          "https://www.forbes.com.au/covers/magazine/how-valve-founder-gabe-newell-turned-half-life-into-a-nearly-10-billion-fortune/"
+        ],
+        [
+          "The HUB (2017)",
+          "https://bluedevilhub.com/2017/11/26/alumni-gabe-newell/"
+        ]
       ]
     },
     {
       "at": 4,
       "key": "timeline-05",
-      "label": "1998",
+      "label": "1996 – 2000",
       "lead": "The Breakthrough",
       "body": [
-        "[Placeholder: the release of Half-Life, the obstacles behind its development and why this turning point mattered.]",
-        "[Source citation to be added.]"
+        "Valve began developing its first video game, **Half-Life**. Originally scheduled for release in 1997, the game was delayed by an entire year after the development team recognized that it did not meet their expectations. Rather than rushing an inferior product to market, Valve chose to invest additional time and resources into improving it.",
+        "On November 19, 1998, Half-Life was officially released, eventually earning Game of the Year recognition from over fifty publications. In 2000, Mike Harrington departed Valve, leaving Newell as its remaining founder. However, Newell’s ambitions extended far beyond creating successful video games."
+      ],
+      "sources": [
+        [
+          "Valve documentary (2023)",
+          "https://www.half-life.com/en/halflife/25th"
+        ],
+        [
+          "BAFTA (2013)",
+          "https://www.bafta.org/stories/gabe-newell-fellowship-in-2013/"
+        ],
+        [
+          "Forbes (2024)",
+          "https://www.forbes.com.au/covers/magazine/how-valve-founder-gabe-newell-turned-half-life-into-a-nearly-10-billion-fortune/"
+        ]
       ]
     },
     {
       "at": 5,
       "key": "timeline-06",
-      "label": "2003 – 2022",
+      "label": "2003 – PRESENT",
       "lead": "Beyond Game Development",
       "body": [
-        "[Placeholder: digital distribution, technological innovations, and their impact on consumers, developers and the industry.]",
-        "[Source citation to be added.]"
+        "On September 12, 2003, Valve launched **Steam**, a digital platform originally designed to simplify the process of updating video games. However, Newell envisioned something far greater: a platform where consumers could purchase games directly over the internet, eliminating the need for physical distribution.",
+        "Despite overwhelming skepticism from the gaming industry, Newell remained committed to his vision. In 2004, Valve required players to install Steam to play Half-Life 2, a controversial decision that ultimately accelerated the platform’s growth. By 2005, Steam began distributing games from independent developers and other companies.",
+        "What began as a simple solution to a technical inconvenience evolved into the world’s leading PC gaming marketplace. In early 2026, Steam surpassed 42 million simultaneous users. Gabe Newell **transformed the gaming industry that made him successful in the first place.**"
+      ],
+      "sources": [
+        [
+          "Valve (2023)",
+          "https://store.steampowered.com/sale/steam20"
+        ],
+        [
+          "PC Gamer (2024)",
+          "https://www.pcgamer.com/gaming-industry/gabe-newell-says-no-one-in-the-industry-thought-steam-would-work-as-a-distribution-platform-im-not-talking-about-1-or-2-people-i-mean-like-99-percent/"
+        ],
+        [
+          "PC Gamer (2026)",
+          "https://www.pcgamer.com/software/platforms/steam-defies-ram-ageddon-and-the-ai-pocalypse-to-smash-through-a-new-concurrent-user-record-and-ill-see-you-back-here-in-like-4-months-when-it-somehow-does-it-again/"
+        ]
       ]
     },
     {
       "at": 6,
       "key": "timeline-07",
-      "label": "2026 / ARCHIVE CUTOFF",
-      "lead": "Redefining Success",
+      "label": "2016 – 2026",
+      "lead": "The Legacy Continues",
       "body": [
-        "[Placeholder: his philosophy, the impact of his choices, and how his story challenges conventional definitions of success. Transition to the argument.]",
-        "[Source citation to be added.]"
+        "Valve continued expanding beyond software into gaming hardware. In 2016, the company collaborated with HTC to launch the HTC Vive virtual reality headset, followed by its own Valve Index in 2019. In 2022, Valve released the **Steam Deck**, bringing portable access to PC gaming libraries.",
+        "By 2026, Gabe Newell had achieved much of what is associated with the traditional American Dream: wealth, financial independence, and professional recognition. Yet he continued to pursue new ideas and opportunities, including projects in marine research and neuroscience.",
+        "**What, then, was he truly working toward?**"
+      ],
+      "sources": [
+        [
+          "Valve (2023)",
+          "https://store.steampowered.com/sale/steam20"
+        ],
+        [
+          "Forbes (2024)",
+          "https://www.forbes.com.au/covers/magazine/how-valve-founder-gabe-newell-turned-half-life-into-a-nearly-10-billion-fortune/"
+        ],
+        [
+          "PC Gamer (2025)",
+          "https://www.pcgamer.com/gaming-industry/gabe-newells-daily-routine-is-get-up-work-go-scuba-diving-says-hes-been-retired-for-a-long-time-but-works-7-days-a-week-the-things-i-get-to-do-every-day-are-super-awesome/"
+        ]
       ]
     }
   ],
