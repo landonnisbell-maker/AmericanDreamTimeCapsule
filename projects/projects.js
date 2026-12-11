@@ -1,5 +1,6 @@
 'use strict';
 (()=>{
+ if(window.DTC_PROJECT_OPEN)return;
  const root=(window.ARC_BASE||'')+'/projects/media/';
  const galleries={'dtc-beta':{title:'Beta Club — State, 1st Place',images:[['overview','The completed state-winning diorama'],['plaque','The Master of Art and Invention — display plaque'],['hero','Leonardo da Vinci — painted figure'],['desk','The working desk']]},'dtc-leonardo':{title:'Leonardo da Vinci Diorama',images:[['overview','The finished workshop'],['hero','Leonardo’s painted face and cloak'],['desk','The working desk'],['flight','Studies of flight'],['pigments','Pigments and tools'],['portrait','The miniature Mona Lisa'],['floor','Terracotta floor'],['plaque','The display plaque']]}};
  const websites={'dtc-byzantine':'https://landonnisbell-maker.github.io/ByzantineEmpireWebsite/','dtc-capsule':(window.ARC_BASE||'')+'/'};
