@@ -1,0 +1,5 @@
+DTC V9.32 patch
+
+- Updates The Artifacts page to use the reddish-orange accent from the new tape cover.
+- Adds page-specific styling for tabs, rules, placeholder media, borders, and background atmosphere.
+- Includes a matching fallback theme in work/artifacts/index.html.
