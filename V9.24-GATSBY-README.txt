@@ -1,0 +1,2 @@
+V9.24 — Native Gatsby Files repair
+Extract into repository root, overwrite five website files. Replaces V9.23 standalone page with original captured HTML and native route data. Uses V9.22 shared renderer with Gatsby-only additions; no other route changed. Three scroll-snap stops, green ambient pulse, draft placeholders. No deletion or cleanup required.
