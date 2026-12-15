@@ -16,51 +16,83 @@
     {
       "kind": "image",
       "src": "/media/subject-timeline/01.webp",
-      "width": 1200,
-      "height": 900,
-      "alt": "Placeholder: Portrait of the subject"
+      "width": 2048,
+      "height": 1151,
+      "alt": "Gabe Newell in a light blue polo, The International 2026 video message",
+      "imageSource": {
+        "label": "The International 2026 · video",
+        "url": "https://youtu.be/paaF-vRabhU?t=686"
+      }
     },
     {
       "kind": "image",
       "src": "/media/subject-timeline/02.webp",
-      "width": 1200,
-      "height": 900,
-      "alt": "Placeholder: Early life / Harvard"
+      "width": 1638,
+      "height": 2048,
+      "alt": "User-supplied early-life graphic with a young Gabe Newell and biographical text",
+      "imageSource": {
+        "label": "Archived copy · original source unverified",
+        "url": "/AmericanDreamTimeCapsule/media/subject-timeline/02.webp",
+        "contextLabel": "Biographical background",
+        "contextUrl": "https://bluedevilhub.com/2017/11/26/alumni-gabe-newell/"
+      }
     },
     {
       "kind": "image",
       "src": "/media/subject-timeline/03.webp",
-      "width": 1200,
-      "height": 900,
-      "alt": "Placeholder: Microsoft / early computing"
+      "width": 1024,
+      "height": 576,
+      "alt": "Early Microsoft Windows computer and software packaging",
+      "imageSource": {
+        "label": "Tom’s Hardware · Windows 1.01",
+        "url": "https://www.tomshardware.com/software/windows/windows-1-01-was-launched-40-years-ago-but-it-didnt-start-well-microsoft-began-its-graphical-os-adventures-40-years-ago"
+      }
     },
     {
       "kind": "image",
       "src": "/media/subject-timeline/04.webp",
-      "width": 1200,
-      "height": 900,
-      "alt": "Placeholder: Founding of Valve"
+      "width": 2048,
+      "height": 1369,
+      "alt": "User-supplied archival photograph identified as Mike Harrington at a desk",
+      "imageSource": {
+        "label": "Archived copy · original source unverified",
+        "url": "/AmericanDreamTimeCapsule/media/subject-timeline/04.webp",
+        "contextLabel": "Valve staff archive",
+        "contextUrl": "https://valvearchive.com/Websites/valvesoftware.com/people.htm"
+      }
     },
     {
       "kind": "image",
       "src": "/media/subject-timeline/05.webp",
-      "width": 1200,
-      "height": 900,
-      "alt": "Placeholder: Half-Life / 1998"
+      "width": 2048,
+      "height": 1491,
+      "alt": "Archival photograph of Gabe Newell at a computer, reported as a Half-Life playtest in 1998",
+      "imageSource": {
+        "label": "1998 photo · published copy",
+        "url": "https://www.90kids.com/post/gabe-newell-testing-half-life-in-his-office-seven-months-before-it-changed-gaming-forever"
+      }
     },
     {
       "kind": "image",
       "src": "/media/subject-timeline/06.webp",
-      "width": 1200,
-      "height": 900,
-      "alt": "Placeholder: Steam / gaming hardware"
+      "width": 1920,
+      "height": 1080,
+      "alt": "Steam logo over a mosaic of PC games",
+      "imageSource": {
+        "label": "Steam · official store graphic",
+        "url": "https://store.steampowered.com/"
+      }
     },
     {
       "kind": "image",
       "src": "/media/subject-timeline/07.webp",
-      "width": 1200,
-      "height": 900,
-      "alt": "Placeholder: Interview / historical legacy"
+      "width": 2048,
+      "height": 1152,
+      "alt": "Steam Frame, Steam Machine, Steam Deck and Steam Controller",
+      "imageSource": {
+        "label": "Valve photograph · Aftermath",
+        "url": "https://aftermath.site/steam-machine-steam-frame-steam-controller-good-choices/"
+      }
     }
   ],
   "sections": [
