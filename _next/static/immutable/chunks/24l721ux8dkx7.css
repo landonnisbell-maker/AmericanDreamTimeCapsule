@@ -452,3 +452,50 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
  aspect-ratio:4.5 / 1;
  object-fit:cover;object-position:center 42%;
 }
+
+/* DTC V9.47 — individual archival display surfaces using the original transparent artifact photographs. */
+.dtc-art-media[data-artifact]{
+ --art-surface:#191918;--art-upper:#38322c;--art-spot:#b3a48b35;
+ --art-halo:#6b534322;--art-scale:1;--art-grain:#e1d8cf;
+ isolation:isolate;
+ background-color:var(--art-surface);
+ background-image:
+  radial-gradient(ellipse 85% 84% at 50% 47%,transparent 20%,#050505a8 100%),
+  radial-gradient(ellipse 62% 68% at 41% 36%,var(--art-spot) 0%,transparent 80%),
+  radial-gradient(ellipse 75% 45% at 75% 93%,var(--art-halo) 0%,transparent 75%),
+  linear-gradient(146deg,var(--art-upper),var(--art-surface) 56%,#0b0b0c);
+ box-shadow:inset 0 0 26px #0006,inset 0 1px 1px #ffffff0b;
+}
+.dtc-art-media[data-artifact]::before{
+ content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+ background-image:repeating-linear-gradient(123deg,transparent 0px,transparent 3px,var(--art-grain) 4px,transparent 5px,transparent 9px);
+ opacity:.025;
+ mask-image:radial-gradient(ellipse at center,#000 5%,#0009 64%,transparent 100%);
+ -webkit-mask-image:radial-gradient(ellipse at center,#000 5%,#0009 64%,transparent 100%);
+}
+.dtc-art-media[data-artifact] img{
+ position:relative;z-index:1;display:block;width:90%;height:90%;min-width:0;min-height:0;
+ max-width:100%;max-height:100%;object-fit:contain;object-position:center;
+ transform:scale(var(--art-scale));filter:drop-shadow(0 9px 15px #0009) drop-shadow(0 2px 3px #0008);
+ pointer-events:none;
+}
+.dtc-art-media[data-artifact="primary"]{
+ --art-surface:#211b17;--art-upper:#44342a;--art-spot:#c398653d;--art-halo:#6d432b29;
+ --art-grain:#dfb987;--art-scale:1;
+}
+.dtc-art-media[data-artifact="turning-point"]{
+ --art-surface:#19191a;--art-upper:#363432;--art-spot:#9a725338;--art-halo:#984a1824;
+ --art-grain:#d1c7bd;--art-scale:1.55;
+}
+.dtc-art-media[data-artifact="complication"]{
+ --art-surface:#201e1a;--art-upper:#454036;--art-spot:#b8a48740;--art-halo:#6a5a3d23;
+ --art-grain:#d7bd91;--art-scale:1;
+}
+.dtc-art-media[data-artifact="symbol"]{
+ --art-surface:#192226;--art-upper:#34474b;--art-spot:#7da4ae37;--art-halo:#386f7d24;
+ --art-grain:#bad8de;--art-scale:1.10;
+}
+.dtc-art-media[data-artifact="gatsby"]{
+ --art-surface:#162123;--art-upper:#394139;--art-spot:#b8a16b32;--art-halo:#285b4d38;
+ --art-grain:#bcba91;--art-scale:1;
+}
