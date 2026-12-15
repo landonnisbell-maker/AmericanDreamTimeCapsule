@@ -316,3 +316,21 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
  .dtc-argument-panel .dtc-argument-filled .pj-copy-body:not(.dtc-argument-citations){font-size:clamp(15px,2.3vw,19px)}
  .dtc-argument-panel .dtc-argument-filled .pj-copy-text{overflow:visible}
 }
+
+
+/* DTC V9.41 — final Argument statement: visible, sequential lilac illumination. */
+.dtc-argument-panel .dtc-argument-filled .pj-copy-body.dtc-argument-final{
+ font-family:var(--dtc-ui);font-size:clamp(15px,2.05vh,22px);line-height:1.45;color:#e6d3ff;
+ border-top:1px solid #b78bfa55;padding-top:clamp(11px,1.6vh,17px);
+}
+.dtc-argument-panel .dtc-argument-closing-wave{color:#e5ceff;font-weight:600;text-shadow:0 0 7px #c395ff9c,0 0 18px #a36bf080}
+.dtc-argument-closing-word{display:inline}
+.dtc-argument-closing-wave.is-visible .dtc-argument-closing-word{
+ animation:dtc-argument-closing-glow 1350ms ease-in-out var(--dtc-closing-delay,0ms) 1 both;
+}
+@keyframes dtc-argument-closing-glow{
+ 0%,100%{color:inherit;text-shadow:inherit}
+ 45%{color:#fff6ff;text-shadow:0 0 5px #f1d6ff,0 0 13px #d29cff,0 0 25px #b27bf8c7}
+}
+@media(max-width:1024px){.dtc-argument-panel .dtc-argument-filled .pj-copy-body.dtc-argument-final{font-size:clamp(16px,2.5vw,21px)}}
+@media(prefers-reduced-motion:reduce){.dtc-argument-closing-wave.is-visible .dtc-argument-closing-word{animation:none!important}}

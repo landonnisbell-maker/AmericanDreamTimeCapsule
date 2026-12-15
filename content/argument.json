@@ -171,9 +171,26 @@
       "label": "05 / COUNTERARGUMENT",
       "lead": "The Contradiction of Success",
       "body": [
-        "[Placeholder: consider the ways Newell's wealth, opportunity, and market power complicate the idea that he rejected the traditional American Dream.]",
-        "[Source citation to be added.]"
-      ]
+        "Although Gabe Newell's journey challenges traditional definitions of the American Dream, **certain aspects of his success complicate this argument.**",
+        "Before founding Valve, Newell had already attended one of the most prestigious universities in the United States and accumulated substantial wealth through Microsoft. While his decision to leave Microsoft involved financial risk, he possessed resources and professional connections that many Americans do not have access to. His success raises questions about **whether the same opportunities are available to everyone, regardless of their circumstances.**",
+        "Furthermore, Valve's business practices have faced criticism. In January 2026, a British tribunal allowed a £656 million lawsuit against Valve to proceed. The lawsuit alleges that Valve's excessive commission fees and restrictions on competition contribute to higher prices for consumers. Although these allegations have yet to be proven in court, **this challenges the idea that Valve consistently prioritizes consumers over financial gain.**",
+        "**Does Newell truly redefine the American Dream, or has he simply achieved unprecedented success within its traditional definition?**"
+      ],
+      "sources": [
+        [
+          "Forbes",
+          "https://www.forbes.com/sites/stephenpastis/2024/10/21/how-valve-founder-gabe-newell-built-one-of-the-worlds-most-profitable-videogame-companies/"
+        ],
+        [
+          "Reuters (2026)",
+          "https://www.reuters.com/legal/litigation/video-game-giant-valve-facing-uk-lawsuit-over-pricing-commissions-2026-01-26/"
+        ],
+        [
+          "Competition Appeal Tribunal",
+          "https://www.catribunal.org.uk/judgments/16407724-vicki-shotbolt-class-representative-limited-v-valve-corporation-judgment-cpo"
+        ]
+      ],
+      "complete": true
     },
     {
       "at": 6,
@@ -181,9 +198,36 @@
       "label": "06 / RESPONSE",
       "lead": "Beyond Financial Prosperity",
       "body": [
-        "[Placeholder: respond to the counterargument by explaining why wealth does not have to be the sole measure of success.]",
-        "[Source citation to be added.]"
-      ]
+        "Although Gabe Newell's financial advantages and Valve's controversial business practices complicate this argument, they do not invalidate it. **Newell achieving financial prosperity, prioritizing innovation, and caring about the well-being of others is a prime example of how he has truly evolved the meaning of the American Dream.**",
+        "In a 2025 interview with Zalkar Saliev, Newell attributed much of his success to luck and the talented individuals he surrounded himself with. Rather than attributing his accomplishments entirely to his own abilities, **Newell acknowledged the importance of the opportunities and people that contributed to his success.** Moreover, having access to an opportunity is not the same as having the skills and determination to capitalize on it. **Gabe Newell still had to put in the work for 13 years** to reach the stage he did at Microsoft, allowing him to take the risk to create a new business.",
+        "While the lawsuit alleges that Valve charges excessive commission fees, **Steam provides developers with valuable services,** including multiplayer infrastructure, cloud storage, and community content distribution. Although Steam's market dominance may influence developers' decisions, distributing games through Steam remains a choice. **Valve also argued** that its effective commission is difficult to calculate without accounting for Steam Keys, which allow developers to sell games through other retailers without paying Valve a commission on those sales.",
+        "Charging for a service does not inherently contradict the creation of value for others. While the lawsuit raises legitimate concerns, it does not erase Newell's accomplishments in recognizing emerging opportunities and transforming the gaming industry.",
+        "Furthermore, in 1931, historian James Truslow Adams described the American Dream as something **greater** than material prosperity, emphasizing the opportunity for individuals to reach their fullest potential.",
+        "**Newell's wealth does not contradict his version of the American Dream; rather, it demonstrates that financial prosperity can be an outcome of success without being its sole purpose.**"
+      ],
+      "sources": [
+        [
+          "Zalkar Saliev (2025)",
+          "https://www.youtube.com/watch?v=oFHXIW37NBM"
+        ],
+        [
+          "Steamworks — Features",
+          "https://partner.steamgames.com/doc/features"
+        ],
+        [
+          "Steamworks — Steam Keys",
+          "https://partner.steamgames.com/doc/features/keys"
+        ],
+        [
+          "Competition Appeal Tribunal",
+          "https://www.catribunal.org.uk/judgments/16407724-vicki-shotbolt-class-representative-limited-v-valve-corporation-judgment-cpo"
+        ],
+        [
+          "Sarah Churchwell — The Catalyst",
+          "https://www.bushcenter.org/catalyst/state-of-the-american-dream/churchwell-history-of-the-american-dream"
+        ]
+      ],
+      "complete": true
     },
     {
       "at": 7,
@@ -191,9 +235,13 @@
       "label": "07 / SO WHAT?",
       "lead": "A Dream Reimagined",
       "body": [
-        "[Placeholder: explain why future historians should study Gabe Newell to understand how American ideas of success evolved.]",
-        "[Source citation to be added.]"
-      ]
+        "As technology continues to evolve, so do the **opportunities** available to individuals and their perceptions of success. Gabe Newell's journey represents a shift in the American Dream, demonstrating how technological advancements have allowed individuals to **pursue ambitions** that previous generations could not have imagined.",
+        "From **leaving Harvard** to **risking his financial security** and **transforming** the gaming industry, Newell repeatedly challenged expectations of success. Even after achieving immense wealth, he continued to pursue **innovation** and **create opportunities** for others while **caring for the community** he serves.",
+        "Future Americans should study Gabe Newell not simply because of his financial accomplishments, but because his journey reveals how the American Dream has evolved alongside technology, entrepreneurship, and changing societal values.",
+        "Although financial prosperity remains an important aspect of the American Dream, it does not have to be its defining characteristic.",
+        "**Perhaps the American Dream should not be measured by how much an individual has accumulated, but by what they have accomplished, the lives they have impacted, and the opportunities they have created for others.**"
+      ],
+      "complete": true
     }
   ],
   "next": {
