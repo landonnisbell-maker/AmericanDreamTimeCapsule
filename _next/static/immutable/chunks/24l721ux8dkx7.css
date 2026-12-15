@@ -443,3 +443,12 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
  .dtc-ed-intro-main .dtc-ed-intro-index span{flex-direction:column;align-items:center;justify-content:center;gap:3px}
  .dtc-ed-intro-main .dtc-ed-intro-index b{font-size:1.12em}
 }
+
+/* DTC V9.46 — cinematic panoramic framing, still constrained by the intro's remaining height. */
+.dtc-ed-intro .dtc-ed-banner{max-width:1280px}
+.dtc-ed-intro .dtc-ed-banner img{
+ width:min(100%,calc(100cqh * 4.5));
+ height:min(100cqh,calc(100cqw / 4.5));
+ aspect-ratio:4.5 / 1;
+ object-fit:cover;object-position:center 42%;
+}
