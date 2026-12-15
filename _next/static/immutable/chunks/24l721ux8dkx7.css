@@ -536,3 +536,36 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 .dtc-art-source a{color:#f1a18b;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 .dtc-art-source a:hover,.dtc-art-source a:focus-visible{color:#ffd8c9}
 .dtc-src-mla{overflow-wrap:anywhere}
+
+/* DTC V10.1 — readable, artifact-only typography beneath the unchanged CRT renderer. */
+.dtc-art-view .dtc-art-body{
+ font-family:"Segoe UI","Trebuchet MS",Arial,sans-serif;
+ font-size:clamp(15px,min(1.14cqw,2.04cqh),21px);
+ font-weight:500;
+ line-height:1.5;
+ color:#f2eee7;
+ letter-spacing:0;
+}
+.dtc-art-view .dtc-art-emphasis{
+ color:#ffc1ad;
+ font-weight:700;
+ text-shadow:0 0 5px #f35b4538;
+}
+.dtc-art-view .dtc-art-copy h2,
+.dtc-art-view .dtc-art-tag{
+ color:#f79b86;
+ font-weight:600;
+}
+.dtc-art-view .dtc-art-source{
+ font-family:"Segoe UI","Trebuchet MS",Arial,sans-serif;
+ font-size:clamp(12px, .84cqw, 16px);
+ font-weight:500;
+ color:#f79b86;
+ line-height:1.45;
+}
+.dtc-art-view .dtc-art-source a{color:#ffc1ad}
+.dtc-art-view .dtc-art-source a:hover,
+.dtc-art-view .dtc-art-source a:focus-visible{color:#ffecdf}
+@media(max-width:900px){
+ .dtc-art-view .dtc-art-body{font-size:14px;line-height:1.45}
+}
