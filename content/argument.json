@@ -77,8 +77,15 @@
       "label": "01 / CONTEXT",
       "lead": "What Is the American Dream?",
       "body": [
-        "[Placeholder: explain the traditional definition of the American Dream, including education, financial success, job security, and upward mobility.]",
-        "[Source citation to be added.]"
+        "The American Dream is commonly understood as the belief that anyone in the United States, regardless of their background or social class at birth, has the opportunity to achieve freedom, prosperity, and success through hard work and determination.",
+        "Financial independence, homeownership, a high education, and professional achievements have become common representations of this idea. However, the American Dream is not a universal definition of success, as individuals can have vastly different ambitions.",
+        "**What did Gabe Newell do to achieve his American Dream?**"
+      ],
+      "sources": [
+        [
+          "Sarah Churchwell — The Catalyst",
+          "https://www.bushcenter.org/catalyst/state-of-the-american-dream/churchwell-history-of-the-american-dream"
+        ]
       ]
     },
     {
@@ -87,8 +94,25 @@
       "label": "02 / CLAIM I",
       "lead": "Risk and Reinvention",
       "body": [
-        "[Placeholder: show how Newell left the financial security of Microsoft, took a professional risk, and challenged the conventional path to success.]",
-        "[Source citation to be added.]"
+        "In 1996, Newell had already accumulated substantial wealth through Microsoft. According to Forbes, Newell and Harrington needed an additional $4 million to establish Valve. Harrington sold his Microsoft shares, while Newell borrowed against his own.",
+        "He was willing to risk what he had because he recognized an opportunity that others had overlooked: **the potential for video games and the internet to revolutionize the software industry.**",
+        "Even after the success of Half-Life, Newell wanted to go further. Despite facing widespread skepticism throughout the gaming industry, Newell pursued the development of **Steam** as a digital distribution platform. Reflecting on the companies that doubted its potential, Newell recalled, “I'm not talking about one or two people. I mean like **99%** of the companies we talked to.”",
+        "Rather than becoming content with his accomplishments, Newell continued to pursue innovation through products such as the Steam Deck.",
+        "**For Newell, financial security was not the goal, but rather a means of innovating and transforming the industry. That is his version of the American Dream.**"
+      ],
+      "sources": [
+        [
+          "Forbes",
+          "https://www.forbes.com/sites/stephenpastis/2024/10/21/how-valve-founder-gabe-newell-built-one-of-the-worlds-most-profitable-videogame-companies/"
+        ],
+        [
+          "PC Gamer — Steam",
+          "https://www.pcgamer.com/gaming-industry/gabe-newell-says-no-one-in-the-industry-thought-steam-would-work-as-a-distribution-platform-im-not-talking-about-1-or-2-people-i-mean-like-99-percent/"
+        ],
+        [
+          "PC Gamer — Valve",
+          "https://www.pcgamer.com/gaming-industry/gabe-newell-says-he-founded-valve-after-doom-showed-him-microsoft-was-missing-the-opportunity-offered-by-the-internet-i-was-willing-to-sort-of-put-my-money-where-my-mouth-was/"
+        ]
       ]
     },
     {
@@ -97,8 +121,25 @@
       "label": "03 / CLAIM II",
       "lead": "Service Beyond Wealth",
       "body": [
-        "[Placeholder: explain how Newell emphasized serving consumers and creating value rather than pursuing wealth alone.]",
-        "[Source citation to be added.]"
+        "While financial prosperity is often considered a measure of success, Gabe Newell's approach to business demonstrates the importance of creating **value for others.**",
+        "Newell discussed this in a 2010 interview with PC Gamer, where he explained that piracy could be reduced by improving the services offered to consumers rather than imposing more restrictions on them. He stated, “Once you create service value for customers, ongoing service value, piracy seems to disappear, right?” Instead of treating customers solely as a source of revenue, Newell recognized that **understanding their needs and improving services could benefit both the customers and the company itself.**",
+        "In a 2014 interview with The Washington Post, Newell discussed how Valve enabled community members to earn money by creating and selling digital content, with some creators earning six-figure incomes. He described the relationship between Valve and its customers as a partnership rather than a traditional business-consumer relationship. Newell not only used his success to benefit others, but also **created opportunities for them to pursue their own ambitions, allowing others to pursue their own American Dream.**",
+        "In February 2022, Valve released a video showing Gabe Newell personally delivering some of the first Steam Decks to customers. Despite his immense wealth, Newell **demonstrated a willingness to interact directly with the people who contributed to his company's success.** He even encouraged customers to email him their feedback, explaining that the numerous messages he receives help him remain connected with the community.",
+        "**For Newell, success is not measured solely by the wealth he accumulates, but also by the opportunities and experiences he creates for others.**"
+      ],
+      "sources": [
+        [
+          "PC Gamer (2010)",
+          "https://www.pcgamer.com/we-ask-gabe-newell-about-piracy-drm-and-episode-three/"
+        ],
+        [
+          "The Washington Post (2014)",
+          "https://www.washingtonpost.com/news/the-switch/wp/2014/01/06/gabe-newell-on-valves-intimate-relationship-with-its-customers/"
+        ],
+        [
+          "Valve (2022)",
+          "https://www.youtube.com/watch?v=9Dy-KWjp-m0"
+        ]
       ]
     },
     {
@@ -107,8 +148,21 @@
       "label": "04 / CLAIM III",
       "lead": "An Unconventional Journey",
       "body": [
-        "[Placeholder: analyze how his path from college dropout to industry leader redefines what achievement can look like.]",
-        "[Source citation to be added.]"
+        "Obtaining a college degree and pursuing a stable career have long been considered traditional paths to achieving the American Dream. However, Gabe Newell's journey demonstrates that **success does not have to follow a predetermined path.**",
+        "In a 2025 interview with Zalkar Saliev, Newell explained that he originally envisioned himself becoming a doctor. Although he had developed a passion for programming at an early age, he had never considered it a realistic career. While attending Harvard, an opportunity to work at Microsoft presented itself, leading him to temporarily leave college. What was originally intended to be a short break turned into a 13-year career.",
+        "Reflecting on his experience at Microsoft, Newell stated, “And it was interesting how much faster I was learning by working at Microsoft, right?” Rather than completing his degree, Newell developed his skills through professional experience, eventually using that knowledge to establish Valve and transform the gaming industry.",
+        "Newell's accomplishments do not diminish the importance of education, but instead challenge the belief that formal education is the only path to success.",
+        "**Newell's journey demonstrates that the American Dream is not confined to a predetermined path, but can be achieved through ambition, adaptability, and a willingness to pursue unconventional opportunities.**"
+      ],
+      "sources": [
+        [
+          "Zalkar Saliev (2025)",
+          "https://www.youtube.com/watch?v=oFHXIW37NBM"
+        ],
+        [
+          "PC Gamer (2025)",
+          "https://www.pcgamer.com/gaming-industry/the-young-gabe-newell-thought-i-was-going-to-be-a-doctor-until-he-ended-up-visiting-his-brother-at-microsoft-where-steve-ballmer-got-mad-and-said-if-youre-going-to-be-hanging-out-here-why-dont-you-do-something-useful/"
+        ]
       ]
     },
     {

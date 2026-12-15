@@ -292,3 +292,27 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 .pj-zoom.is-closing .dtc-focus-return-crt{visibility:visible;opacity:var(--dtc-return-crt,0);}
 .pj-zoom .pj-zoom-close{z-index:2;}
 @media(prefers-reduced-motion:reduce){.pj-zoom.is-closing .dtc-focus-return-crt{visibility:hidden;opacity:0;}}
+
+
+/* DTC V9.40 — the four completed Argument sections, scoped to their text panels. */
+.dtc-argument-panel .dtc-argument-filled{gap:clamp(10px,1.6vh,18px);padding:clamp(14px,1.9cqw,32px)}
+.dtc-argument-panel .dtc-argument-filled .pj-copy-label{padding-bottom:9px}
+.dtc-argument-panel .dtc-argument-filled .pj-copy-text{gap:clamp(8px,1.15vh,14px);min-height:0}
+.dtc-argument-panel .dtc-argument-filled .pj-copy-lead{font-size:clamp(25px,3.7vh,42px);margin-bottom:0}
+.dtc-argument-panel .dtc-argument-filled .pj-copy-body:not(.dtc-argument-citations){font-size:clamp(14px,1.83vh,20px);line-height:1.43}
+.dtc-argument-panel .dtc-argument-emphasis{font-weight:600;color:#d9bbff;text-shadow:0 0 7px #b78bfa99,0 0 18px #9673bd66}
+.dtc-argument-panel .dtc-argument-filled .dtc-argument-citations{font-size:clamp(10px,1.25vh,13px);line-height:1.45;overflow-wrap:anywhere;padding-top:9px}
+.dtc-argument-citations a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.dtc-argument-citations a:hover{color:#e6d6ff}
+.dtc-argument-filled .pj-copy-text:focus{outline:none}
+.dtc-argument-filled .pj-copy-text:focus-visible{outline:1px solid #9673bd80;outline-offset:3px}
+@media(min-width:1025px){
+ .dtc-argument-panel .dtc-argument-filled{width:57%;max-height:100%;justify-content:flex-start}
+ .dtc-argument-panel .dtc-argument-filled+.pj-shot{width:38%}
+ .dtc-argument-panel .dtc-argument-filled .pj-copy-text{overflow-x:hidden;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#9673bd80 transparent;padding-inline-end:5px;cursor:auto}
+ .dtc-argument-panel .dtc-argument-filled .pj-copy-text>*{flex-shrink:0}
+}
+@media(max-width:1024px){
+ .dtc-argument-panel .dtc-argument-filled .pj-copy-body:not(.dtc-argument-citations){font-size:clamp(15px,2.3vw,19px)}
+ .dtc-argument-panel .dtc-argument-filled .pj-copy-text{overflow:visible}
+}
