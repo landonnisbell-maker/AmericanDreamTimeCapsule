@@ -398,3 +398,48 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
  .dtc-ed-intro-index{grid-template-columns:1fr;gap:7px}.dtc-ed-takeaway{font-size:clamp(20px,4.4vw,28px)}.dtc-ed-final-line{font-size:clamp(28px,5.8vw,44px)}
 }
 @media(prefers-reduced-motion:reduce){.dtc-ed-view .dtc-ed-position,.dtc-ed-view .dtc-ed-stop.is-active .dtc-ed-title,.dtc-ed-view .dtc-ed-stop.is-active .dtc-ed-label,.dtc-ed-view .dtc-thesis-word{animation:none!important}}
+
+/* DTC V9.45 — exactly one viewport for the thesis, with the banner fitted to its remaining space. */
+.dtc-ed-scroll>.dtc-ed-intro{
+ height:100%;min-height:100%;max-height:100%;
+ padding-block:clamp(7px,1.25cqh,15px);
+ container-type:size;container-name:dtc-argument-intro;
+}
+.dtc-ed-intro .dtc-ed-intro-main{
+ height:100%;min-height:0;max-height:100%;width:min(100%,1300px);
+ display:grid;grid-template-columns:minmax(0,1fr);
+ grid-template-rows:repeat(5,max-content) minmax(0,1fr);
+ gap:clamp(5px,1.15cqh,12px);justify-items:center;align-items:center;
+}
+.dtc-ed-intro .dtc-ed-meta{margin-bottom:0}
+.dtc-ed-intro .dtc-ed-banner{
+ width:100%;max-width:1060px;height:auto;min-height:0;max-height:100%;
+ align-self:stretch;justify-self:center;display:flex;align-items:center;justify-content:center;
+ container-type:size;mask-image:none;-webkit-mask-image:none;
+}
+.dtc-ed-intro .dtc-ed-banner img{
+ display:block;width:min(100%,1060px,calc(100cqh * 2.65629053));height:auto;
+ max-width:100%;max-height:100%;aspect-ratio:2048/771;object-fit:contain;
+ mask-image:linear-gradient(to right,transparent 0%,#000 14%,#000 86%,transparent 100%);
+ -webkit-mask-image:linear-gradient(to right,transparent 0%,#000 14%,#000 86%,transparent 100%);
+}
+/* Tight viewports retain the complete thesis and image, rather than acquiring an extra scroll stop. */
+@container dtc-argument-intro (max-height:550px){
+ .dtc-ed-intro-main{gap:6px}
+ .dtc-ed-intro-main .dtc-ed-meta{font-size:clamp(9px,2cqh,12px)}
+ .dtc-ed-intro-main .dtc-ed-title{font-size:clamp(23px,5.9cqh,41px)}
+ .dtc-ed-intro-main .dtc-ed-thesis{font-size:clamp(22px,6.3cqh,42px);line-height:1.15}
+ .dtc-ed-intro-main .dtc-ed-intro-index{padding-block:6px;gap:9px;font-size:clamp(10px,2.2cqh,14px)}
+ .dtc-ed-intro-main .dtc-ed-scroll-cue{font-size:clamp(9px,2.1cqh,12px)}
+}
+@container dtc-argument-intro (max-width:600px){
+ .dtc-ed-intro-main{gap:6px}
+ .dtc-ed-intro-main .dtc-ed-title{font-size:clamp(21px,5.6cqw,34px)}
+ .dtc-ed-intro-main .dtc-ed-thesis{font-size:clamp(19px,5.8cqw,34px);line-height:1.14}
+ .dtc-ed-intro-main .dtc-ed-intro-index{
+  grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;
+  padding-block:5px;font-size:clamp(10px,2.9cqw,13px);line-height:1.2
+ }
+ .dtc-ed-intro-main .dtc-ed-intro-index span{flex-direction:column;align-items:center;justify-content:center;gap:3px}
+ .dtc-ed-intro-main .dtc-ed-intro-index b{font-size:1.12em}
+}
