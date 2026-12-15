@@ -278,3 +278,10 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 .pj-zoom.is-closing .pj-zoom-close{opacity:0;transition:opacity .22s;pointer-events:none}
 /* Keep the no-motion path visible even when its zoom progress is unset. */
 @media(prefers-reduced-motion:reduce){.pj-zoom.is-grown .pj-zoom-stage{opacity:1}.pj-zoom .pj-zoom-close{transition:none}}
+
+/* DTC V9.38 — stable focus hit target, registered return handoff. */
+.pj-zoom .pj-zoom-close,.pj-zoom .pj-zoom-close:hover,.pj-zoom .pj-zoom-close:focus-visible{animation:none!important;transform:none!important;clip-path:none!important;left:0;right:0;margin-inline:auto;width:max-content;max-width:calc(100% - 24px)}
+.pj-zoom .dtc-focus-close-label{display:inline-block;pointer-events:none}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.pj-zoom .pj-zoom-close:hover .dtc-focus-close-label{animation:channel-hover .36s step-end 1}}
+.pj-zoom.is-grown.is-closing .pj-zoom-stage{opacity:var(--dtc-return-opacity,1);transition:none}
+@media(prefers-reduced-motion:reduce){.pj-zoom .dtc-focus-close-label{animation:none!important}.pj-zoom.is-grown.is-closing .pj-zoom-stage{opacity:1}}
