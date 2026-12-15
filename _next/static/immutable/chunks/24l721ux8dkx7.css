@@ -537,35 +537,43 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 .dtc-art-source a:hover,.dtc-art-source a:focus-visible{color:#ffd8c9}
 .dtc-src-mla{overflow-wrap:anywhere}
 
-/* DTC V10.1 — readable, artifact-only typography beneath the unchanged CRT renderer. */
-.dtc-art-view .dtc-art-body{
- font-family:"Segoe UI","Trebuchet MS",Arial,sans-serif;
- font-size:clamp(15px,min(1.14cqw,2.04cqh),21px);
- font-weight:500;
- line-height:1.5;
- color:#f2eee7;
- letter-spacing:0;
+/* DTC V10.2 — original V10 typography, with a gently eased Record 03 CRT strength.
+   The document root persists through SPA navigation, so the strengths can keep
+   interpolating even if a new page mounts a fresh CRT overlay. */
+@property --dtc-crt-pixel-strength {
+ syntax: "<number>";
+ inherits: true;
+ initial-value: 1;
 }
-.dtc-art-view .dtc-art-emphasis{
- color:#ffc1ad;
- font-weight:700;
- text-shadow:0 0 5px #f35b4538;
+@property --dtc-crt-line-strength {
+ syntax: "<number>";
+ inherits: true;
+ initial-value: 1;
 }
-.dtc-art-view .dtc-art-copy h2,
-.dtc-art-view .dtc-art-tag{
- color:#f79b86;
- font-weight:600;
+:root {
+ --dtc-crt-pixel-strength: 1;
+ --dtc-crt-line-strength: 1;
+ transition: --dtc-crt-pixel-strength 650ms ease-in-out, --dtc-crt-line-strength 650ms ease-in-out;
 }
-.dtc-art-view .dtc-art-source{
- font-family:"Segoe UI","Trebuchet MS",Arial,sans-serif;
- font-size:clamp(12px, .84cqw, 16px);
- font-weight:500;
- color:#f79b86;
- line-height:1.45;
+:root:has(.dtc-art-view) {
+ --dtc-crt-pixel-strength: .72;
+ --dtc-crt-line-strength: .68;
 }
-.dtc-art-view .dtc-art-source a{color:#ffc1ad}
-.dtc-art-view .dtc-art-source a:hover,
-.dtc-art-view .dtc-art-source a:focus-visible{color:#ffecdf}
-@media(max-width:900px){
- .dtc-art-view .dtc-art-body{font-size:14px;line-height:1.45}
+/* Multiply the original RGB mask and curved scanline canvas; don't alter
+   geometry, spacing, rendering, roll, grain, vignette, or flicker cadence. */
+.vhs-crt:before {
+ --dtc-crt-layer-strength: var(--dtc-crt-pixel-strength,1);
+ opacity: var(--dtc-crt-layer-strength);
+}
+.vhs-crt-lines {
+ --dtc-crt-layer-strength: var(--dtc-crt-line-strength,1);
+ opacity: var(--dtc-crt-layer-strength);
+}
+/* The original flicker midpoint was .94. Preserve that exact multiplier
+   so opacity animations cannot override the softened record-specific mask. */
+@keyframes crt-flicker {
+ 50% { opacity: calc(.94 * var(--dtc-crt-layer-strength,1)); }
+}
+@media (prefers-reduced-motion:reduce) {
+ :root { transition-duration: 0s, 0s; }
 }
