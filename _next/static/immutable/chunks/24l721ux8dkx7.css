@@ -285,3 +285,10 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.pj-zoom .pj-zoom-close:hover .dtc-focus-close-label{animation:channel-hover .36s step-end 1}}
 .pj-zoom.is-grown.is-closing .pj-zoom-stage{opacity:var(--dtc-return-opacity,1);transition:none}
 @media(prefers-reduced-motion:reduce){.pj-zoom .dtc-focus-close-label{animation:none!important}.pj-zoom.is-grown.is-closing .pj-zoom-stage{opacity:1}}
+
+/* DTC V9.39 — use the native CRT texture during the returning image's motion. */
+.pj-zoom .dtc-focus-return-crt{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;visibility:hidden;clip-path:var(--dtc-return-clip,inset(50%));}
+.pj-zoom .dtc-focus-return-crt .vhs-crt{view-transition-name:none;}
+.pj-zoom.is-closing .dtc-focus-return-crt{visibility:visible;opacity:var(--dtc-return-crt,0);}
+.pj-zoom .pj-zoom-close{z-index:2;}
+@media(prefers-reduced-motion:reduce){.pj-zoom.is-closing .dtc-focus-return-crt{visibility:hidden;opacity:0;}}
