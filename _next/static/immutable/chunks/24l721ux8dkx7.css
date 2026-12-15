@@ -267,3 +267,14 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 .pj-track:has(>.pj-intro[aria-label="The Subject"]) .dtc-subject-citations{font-size:clamp(10px,calc(13 * var(--u)),13px);line-height:1.5;color:var(--dtc-blue)}
 .pj-track:has(>.pj-intro[aria-label="The Subject"]) .dtc-subject-citations a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .pj-track:has(>.pj-intro[aria-label="The Subject"]) .dtc-subject-citations a:hover{color:#d0eaff}
+
+/* DTC V9.37 — native Focus controls and smooth image/CRT handoff. */
+.pj-zoom{--dtc-focus-head:calc(var(--pad-y) + 58px);--dtc-focus-foot:max(10px,calc(var(--pad-y) * .45))}
+.pj-zoom .pj-zoom-shot{inset:var(--dtc-focus-head) var(--margin) var(--dtc-focus-foot)}
+.pj-zoom .pj-zoom-close{top:calc(var(--pad-y) + 3px);left:50%;transform:translateX(-50%);mix-blend-mode:normal;color:var(--ink);background:#111;border:1px solid #ece9e166;padding:9px 16px;min-height:36px;font-size:var(--type);line-height:1.2;white-space:nowrap;cursor:pointer;transition:background .18s,border-color .18s,color .18s,opacity .22s;opacity:1}
+.pj-zoom .pj-zoom-close:hover,.pj-zoom .pj-zoom-close:focus-visible{background:#242424;border-color:var(--ink);color:#fff;opacity:1}
+.pj-zoom .pj-zoom-close:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+.pj-zoom.is-grown .pj-zoom-stage{opacity:clamp(0,calc(var(--zp,1) * 5),1)}
+.pj-zoom.is-closing .pj-zoom-close{opacity:0;transition:opacity .22s;pointer-events:none}
+/* Keep the no-motion path visible even when its zoom progress is unset. */
+@media(prefers-reduced-motion:reduce){.pj-zoom.is-grown .pj-zoom-stage{opacity:1}.pj-zoom .pj-zoom-close{transition:none}}
