@@ -800,3 +800,40 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
  .vhs:has(> .dtc-welcome.is-exiting) > .vhs-crt{transition:none;}
  .dtc-welcome.is-visible .dtc-welcome-enter:hover:not(:disabled){animation:none;opacity:1;visibility:visible;transform:none;}
 }
+
+/* DTC V10.11 — seamless black perimeter on every CRT page.
+   The outer matte and document use the same black. An opaque-to-transparent
+   edge fade covers the exact glass/content inset, softening the rectangle
+   without changing the inner screen, imagery, scanlines, or navigation. */
+html:has(.tv),body:has(.tv),.tv{background-color:#000;}
+.tv::after{
+ content:"";position:absolute;inset:0;z-index:61;pointer-events:none;
+ background:
+  linear-gradient(to right,#000 0 2.7%,#000b 3.5%,#0005 4.7%,transparent 6.4%),
+  linear-gradient(to left,#000 0 2.7%,#000b 3.5%,#0005 4.7%,transparent 6.4%),
+  linear-gradient(to bottom,#000 0 2.9%,#000b 3.7%,#0005 4.9%,transparent 6.6%),
+  linear-gradient(to top,#000 0 2.9%,#000b 3.7%,#0005 4.9%,transparent 6.6%),
+  radial-gradient(ellipse farthest-corner at center,transparent 73%,#0002 91%,#0005 100%);
+}
+@media(max-width:700px){
+ .tv::after{
+  background:
+   linear-gradient(to right,#000 0 2.7%,#0008 3.4%,transparent 4.8%),
+   linear-gradient(to left,#000 0 2.7%,#0008 3.4%,transparent 4.8%),
+   linear-gradient(to bottom,#000 0 2.9%,#0008 3.6%,transparent 5%),
+   linear-gradient(to top,#000 0 2.9%,#0008 3.6%,transparent 5%);
+ }
+}
+/* The welcome genuinely turns off the glass/CRT rather than leaving faint
+   versions of those layers. Keep the native loading screen as-is. */
+.vhs:has(> .dtc-welcome.is-visible),
+.vhs > .dtc-welcome.is-visible,
+.vhs > .dtc-welcome.is-exiting{background-color:#000;}
+.tv:has(> .vhs > .dtc-welcome.is-visible) > .tv-glass,
+.vhs:has(> .dtc-welcome.is-visible) > .vhs-crt{opacity:0;}
+/* When Enter is pressed, the existing welcome fade reveals the ordinary
+   screen underneath as the original CRT and glass fade back in. */
+.vhs:has(> .dtc-welcome.is-exiting){transition:background-color .65s ease;}
+@media(prefers-reduced-motion:reduce){
+ .vhs:has(> .dtc-welcome.is-exiting){transition:none;}
+}
