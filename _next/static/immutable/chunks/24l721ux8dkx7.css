@@ -608,3 +608,21 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 @media(prefers-reduced-motion:reduce){
  .dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-response .dtc-ref-last-word{animation:none!important;opacity:1;}
 }
+
+/* V10.6 — reveal the heading, then the response, then the original looping illumination. */
+@keyframes dtc-ref-sequential-light{
+ 0%{opacity:0;text-shadow:none}
+ 45%{opacity:1;text-shadow:0 0 12px #e2d4a77a}
+ 100%{opacity:1;text-shadow:none}
+}
+.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-response .dtc-ref-word{
+ animation-name:dtc-ref-sequential-light;
+}
+.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-prompt .dtc-ref-word{
+ animation-name:dtc-ref-sequential-light,dtc-ref-heading-wave;
+}
+.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-response .dtc-ref-last-word,
+.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-closing h1 .dtc-ref-word,
+.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-final-line .dtc-ref-word{
+ animation-name:dtc-ref-sequential-light,dtc-ref-finale-wave;
+}

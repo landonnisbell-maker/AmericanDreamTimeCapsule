@@ -131,31 +131,31 @@ function DtcSources(){
 const dtcReflectionData=[
  {
   "prompt": "At the beginning of this project, I believed the American Dream was...",
-  "response": "At the beginning of this project, I believed the American Dream was primarily about achieving **financial prosperity.** I thought the main goal was to work hard, accumulate as much wealth as possible, and eventually retire comfortably. To me, success meant reaching a point in life where I could enjoy the benefits of my hard work without having to worry about money."
+  "response": "primarily about achieving **financial prosperity.** I thought the main goal was to work hard, accumulate as much wealth as possible, and eventually retire comfortably. To me, success meant reaching a point in life where I could enjoy the benefits of my hard work without having to worry about money."
  },
  {
   "prompt": "After researching my subject, I now believe...",
-  "response": "After researching Gabe Newell, I now believe that the American Dream is **much more than financial prosperity.** Wealth does not have to be the main goal, but rather a means of pursuing greater ambitions. I believe true success comes from doing what you love, continuing to innovate, caring for others, and using your accomplishments to **make the world a better place.**"
+  "response": "that the American Dream is **much more than financial prosperity.** Wealth does not have to be the main goal, but rather a means of pursuing greater ambitions. I believe true success comes from doing what you love, continuing to innovate, caring for others, and using your accomplishments to **make the world a better place.**"
  },
  {
   "prompt": "The most surprising piece of evidence I discovered was...",
-  "response": "The most surprising piece of evidence I discovered was that Gabe Newell had worked at Microsoft for **13 years** and was already a multimillionaire before founding Valve. What surprised me most was that he had already achieved what many people would consider the American Dream, yet he was willing to risk his financial security to pursue something greater. Rather than retiring comfortably, **he chose to continue innovating and pursue his passion.**"
+  "response": "that Gabe Newell had worked at Microsoft for **13 years** and was already a multimillionaire before founding Valve. What surprised me most was that he had already achieved what many people would consider the American Dream, yet he was willing to risk his financial security to pursue something greater. Rather than retiring comfortably, **he chose to continue innovating and pursue his passion.**"
  },
  {
   "prompt": "The evidence that most challenged my argument was...",
-  "response": "The evidence that most challenged my argument was the **antitrust lawsuit against Valve.** The allegations of excessive commission fees and restrictions on competition challenged my belief that Valve prioritizes its community over financial gain. This evidence pushed me to consider both sides of my argument and recognize that even an innovative and successful company can have flaws. **Success does not necessarily mean perfection.**"
+  "response": "the **antitrust lawsuit against Valve.** The allegations of excessive commission fees and restrictions on competition challenged my belief that Valve prioritizes its community over financial gain. This evidence pushed me to consider both sides of my argument and recognize that even an innovative and successful company can have flaws. **Success does not necessarily mean perfection.**"
  },
  {
   "prompt": "My understanding of Gatsby changed because...",
-  "response": "My understanding of Gatsby changed because I originally believed that he understood what the American Dream truly meant. Like Gatsby, I believed that accumulating wealth was the key to achieving happiness and fulfilling one's ambitions. However, after researching Gabe Newell, I realized that **I shared Gatsby's misconception.** Wealth alone cannot guarantee happiness or fulfillment. What matters more is how we use our success and what we choose to pursue."
+  "response": "I originally believed that he understood what the American Dream truly meant. Like Gatsby, I believed that accumulating wealth was the key to achieving happiness and fulfilling one's ambitions. However, after researching Gabe Newell, I realized that **I shared Gatsby's misconception.** Wealth alone cannot guarantee happiness or fulfillment. What matters more is how we use our success and what we choose to pursue."
  },
  {
   "prompt": "If Fitzgerald were writing The Great Gatsby today, I think he would say...",
-  "response": "If Fitzgerald were writing *The Great Gatsby* today, I think he would challenge the importance society places on wealth and social status. Rather than focusing on the distinction between **old money and new money**, I believe he would explore what individuals actually accomplish with their success. People like Gabe Newell demonstrate that the American Dream can be about innovation, pursuing passions, and creating opportunities for others rather than simply accumulating wealth."
+  "response": "that society places too much importance on wealth and social status. Rather than focusing on the distinction between **old money and new money**, I believe he would explore what individuals actually accomplish with their success. People like Gabe Newell demonstrate that the American Dream can be about innovation, pursuing passions, and creating opportunities for others rather than simply accumulating wealth."
  },
  {
   "prompt": "The most important thing I want a future historian to understand about the American Dream is...",
-  "response": "The most important thing I want a future historian to understand is that the American Dream is often measured by financial prosperity. Many people believe that the wealthier someone becomes, the closer they are to achieving it. However, I believe the American Dream is about **innovation, taking risks, and having the determination to overcome failure.** Although success is never guaranteed, we should not allow the fear of failure to prevent us from pursuing our ambitions.\n\n**The American Dream is not about how much wealth we accumulate, but what we have the courage to accomplish.**"
+  "response": "that it is often measured by financial prosperity. Many people believe that the wealthier someone becomes, the closer they are to achieving it. However, I believe the American Dream is about **innovation, taking risks, and having the determination to overcome failure.** Although success is never guaranteed, we should not allow the fear of failure to prevent us from pursuing our ambitions.\n\n**The American Dream is not about how much wealth we accumulate, but what we have the courage to accomplish.**"
  }
 ];
 function DtcReflection(){
@@ -175,9 +175,16 @@ function DtcReflection(){
   return()=>{el.removeEventListener("scroll",sync);el.removeEventListener("wheel",wheel);window.removeEventListener("keydown",key);cancelAnimationFrame(frame);};
  },[]);
  const J=(tag,props,...children)=>(0,a.createElement)(tag,props,...children),num=i=>String(i+1).padStart(2,"0"),end=active===dtcReflectionData.length;
- const words=(text,offset=0)=>text.split(/(\s+)/).map((word,i)=>/^\s+$/.test(word)?word:J("span",{key:i,className:"dtc-ref-word",style:{"--ref-delay":`${(Math.floor(i/2)+offset)*75}ms`,"--ref-wave-delay":`${2300+(Math.floor(i/2)+offset)*150}ms`}},word));
- const responseWords=(text,final=false)=>{
-  const parts=text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g),total=text.replace(/\*/g,"").trim().split(/\s+/).length;
+ const wordCount=text=>text.replace(/\*/g,"").trim().split(/\s+/).filter(Boolean).length;
+ const sequence=(heading,body)=>{
+  const bodyStart=Math.max(0,wordCount(heading)-1)*75+950+120;
+  const waveStart=bodyStart+Math.max(0,wordCount(body)-1)*75+950+180;
+  return {bodyStart,waveStart};
+ };
+ const words=(text,start=0,waveStart=2300)=>text.split(/(\s+)/).map((word,i)=>/^\s+$/.test(word)?word:J("span",{key:i,className:"dtc-ref-word",style:{"--ref-delay":`${start+Math.floor(i/2)*75}ms`,"--ref-wave-delay":`${waveStart+Math.floor(i/2)*150}ms`}},word));
+ const closingHeading="The dream is not finished.",closingBody="It is still being redefined.",closingSequence=sequence(closingHeading,closingBody);
+ const responseWords=(text,final=false,timing)=>{
+  const parts=text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g);
   let n=0,serial=0,finalN=0;
   return parts.flatMap((part,idx)=>{
    if(!part)return [];
@@ -185,8 +192,8 @@ function DtcReflection(){
    const content=bold?part.slice(2,-2):italic?part.slice(1,-1):part;
    return content.split(/(\s+)/).filter(Boolean).map(word=>{
     if(/^\s+$/.test(word))return word;
-    const i=n++,key=serial++,wave=total*75+1050+(last?finalN++*150:0);
-    return J("span",{key,className:"dtc-ref-word"+(bold?" dtc-ref-emphasis":"")+(italic?" dtc-ref-italic":"")+(last?" dtc-ref-last-word":""),style:{"--ref-delay":i*75+"ms","--ref-wave-delay":wave+"ms"}},word)
+    const i=n++,key=serial++,wave=timing.waveStart+(last?finalN++*150:0);
+    return J("span",{key,className:"dtc-ref-word"+(bold?" dtc-ref-emphasis":"")+(italic?" dtc-ref-italic":"")+(last?" dtc-ref-last-word":""),style:{"--ref-delay":timing.bodyStart+i*75+"ms","--ref-wave-delay":wave+"ms"}},word)
    });
   });
  };
@@ -194,12 +201,12 @@ function DtcReflection(){
   J("section",{className:"dtc-ref-shell","aria-label":"The Reflection"},
    J("div",{className:"dtc-ref-kicker"},"DTC / RECORD 06 / FINAL REFLECTION"),
    J("div",{ref:scroll,className:"dtc-ref-scroll",tabIndex:0,"aria-label":"Scroll through seven reflections and the closing sequence"},
-    ...dtcReflectionData.map((item,i)=>J("section",{key:i,className:"dtc-ref-stop"+(active===i?" is-active":""),"aria-label":"Reflection "+num(i)},J("div",{className:"dtc-ref-composition"},
+    ...dtcReflectionData.map((item,i)=>{const timing=sequence(item.prompt,item.response);return J("section",{key:i,className:"dtc-ref-stop"+(active===i?" is-active":""),"aria-label":"Reflection "+num(i)},J("div",{className:"dtc-ref-composition"},
      J("p",{className:"dtc-ref-number"},"REFLECTION "+num(i)+" / 07"),
-     J("h1",{className:"dtc-ref-prompt"},words(item.prompt)),J("div",{className:"dtc-ref-rule","aria-hidden":true}),
-     J("div",{className:"dtc-ref-response"},item.response?J("p",null,responseWords(item.response,i===dtcReflectionData.length-1)):J("p",{className:"dtc-ref-placeholder"},"Reflection response to be added."))))),
+     J("h1",{className:"dtc-ref-prompt"},words(item.prompt,0,timing.waveStart)),J("div",{className:"dtc-ref-rule","aria-hidden":true}),
+     J("div",{className:"dtc-ref-response"},item.response?J("p",null,responseWords(item.response,i===dtcReflectionData.length-1,timing)):J("p",{className:"dtc-ref-placeholder"},"Reflection response to be added."))));}),
     J("section",{className:"dtc-ref-stop dtc-ref-end"+(end?" is-active":""),"aria-label":"Transmission complete"},J("div",{className:"dtc-ref-closing"},
-     J("p",{className:"dtc-ref-number"},"TRANSMISSION COMPLETE"),J("h1",null,words("The dream is not finished.")),J("p",{className:"dtc-ref-final-line"},words("It is still being redefined.",5)),J("div",{className:"dtc-ref-rule","aria-hidden":true}),
+     J("p",{className:"dtc-ref-number"},"TRANSMISSION COMPLETE"),J("h1",null,words(closingHeading,0,closingSequence.waveStart)),J("p",{className:"dtc-ref-final-line"},words(closingBody,closingSequence.bodyStart,closingSequence.waveStart)),J("div",{className:"dtc-ref-rule","aria-hidden":true}),
      J("div",{className:"dtc-ref-credits"},J("p",null,"DIGITAL TIME CAPSULE"),J("p",null,"ARCHIVED IN 2026 — PRESERVED FOR 2050"),J("p",null,"CREATED BY LANDON ISBELL")),
      J(c.default,{href:"/",className:"dtc-ref-eject","aria-label":"Eject tape and return home"},J("span",{className:"dtc-ref-eject-icon","aria-hidden":true},"⏏"),"EJECT TAPE")))),
    J("div",{className:"dtc-ref-progress","aria-hidden":true},...Array.from({length:8},(_,i)=>J("i",{key:i,className:(i===active?"is-active ":"")+(i===7?"is-end":"")}))),
