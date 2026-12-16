@@ -896,3 +896,21 @@ html,body,.tv{background-color:#000;}
   width:calc(100% - var(--dtc-subject-intro-inset));
  }
 }
+
+/* DTC V10.16 — keep signal noise and the blue channel flash physically
+   inside the same native CRT contour, even while root snapshots move.
+   The view-transition overlay spans the viewport; the live glass uses
+   inset: 2.6vh 2.4vw, so the identical mask is centered at 95.2% x 94.8%.
+   Apply to the composed transition, not individual moving snapshots.
+   Outside the lens the existing black document remains visible. */
+::view-transition{
+ -webkit-mask-image:var(--dtc-lens-window);
+ mask-image:var(--dtc-lens-window);
+ -webkit-mask-position:center;
+ mask-position:center;
+ -webkit-mask-size:95.2% 94.8%;
+ mask-size:95.2% 94.8%;
+ -webkit-mask-repeat:no-repeat;
+ mask-repeat:no-repeat;
+ mask-mode:alpha;
+}
