@@ -598,3 +598,13 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 @media(max-width:700px){
  .dtc-gatsby-view .dtc-gatsby-interpret{max-width:100%}
 }
+
+/* V10.5 — Reflection response emphasis only. Preserve existing CRT and scroll transitions. */
+.dtc-ref-response .dtc-ref-emphasis{color:var(--ref-champagne);font-weight:600;}
+.dtc-ref-response .dtc-ref-italic{font-style:italic;}
+.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-response .dtc-ref-last-word{
+ animation:dtc-ref-word-light .95s ease var(--ref-delay,0ms) 1 both,dtc-ref-finale-wave 3.6s ease-in-out var(--ref-wave-delay,2300ms) infinite;
+}
+@media(prefers-reduced-motion:reduce){
+ .dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-response .dtc-ref-last-word{animation:none!important;opacity:1;}
+}
