@@ -111,8 +111,8 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 .vhs-about-loop > .vhs-about-pair:last-child {margin-top:calc(-120 * var(--u));}
 
 /* DTC navigation: two header links mirror the footer columns. */
-@media (min-width:1025px){.vhs-nav{left:calc(75cqw - 2 * var(--u));right:var(--margin);justify-content:space-between;gap:0}.vhs-nav>.vhs-nav-projects{margin-left:auto;text-align:right}}
-@media (min-width:701px) and (max-width:1024px){.vhs-nav{justify-content:space-between}.vhs-nav>.vhs-nav-projects{margin-left:auto;text-align:right}}
+@media (min-width:1025px){.vhs-nav{left:calc(75cqw - 2 * var(--u));right:var(--margin);justify-content:space-between;gap:0}.vhs-nav>.vhs-nav-profile{margin-left:auto;text-align:right}}
+@media (min-width:701px) and (max-width:1024px){.vhs-nav{justify-content:space-between}.vhs-nav>.vhs-nav-profile{margin-left:auto;text-align:right}}
 @media (max-width:700px){.vhs-home{right:calc(var(--margin) + 15 * (1ch - .04em) + 16px + 24px)}}
 
 
@@ -208,24 +208,24 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 .dtc-ref-prompt,.dtc-ref-closing h1{margin:0;max-width:100%;font-family:var(--font-display),Georgia,serif;font-size:clamp(26px,min(3.7cqw,6.2cqh),68px);line-height:1.13;font-weight:400;font-style:italic;text-transform:none;letter-spacing:-.025em;color:var(--ref-champagne);text-wrap:balance;}
 .dtc-ref-rule{width:clamp(44px,7cqw,100px);height:1px;flex:none;background:linear-gradient(90deg,transparent,#b5a34b99,transparent);}
 .dtc-ref-response{width:min(100%,760px);min-height:clamp(85px,19cqh,210px);display:flex;align-items:flex-start;justify-content:center;text-align:center;}.dtc-ref-response p{margin:0;white-space:pre-wrap;text-transform:none;font-family:var(--font-display),Georgia,serif;font-size:clamp(15px,min(1.5cqw,2.5cqh),26px);line-height:1.6;font-weight:400;color:var(--ref-ink);}.dtc-ref-response .dtc-ref-placeholder{font-size:clamp(13px,1.1cqw,19px);font-style:italic;color:#aaa494;}
-.dtc-ref-word{display:inline-block;opacity:.72;}.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-word{animation:dtc-ref-word-light .95s ease both;animation-delay:var(--ref-delay,0ms);}@keyframes dtc-ref-word-light{0%{opacity:.22;text-shadow:none}45%{opacity:1;text-shadow:0 0 12px #e2d4a77a}100%{opacity:1;text-shadow:none}}
+.dtc-ref-word{display:inline-block;opacity:.72;}.dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-word{animation:dtc-ref-word-light .95s ease both;animation-delay:var(--ref-delay,0ms);}@keyframes dtc-ref-word-light{0%{opacity:.22;text-shadow:none}45%{opacity:1;text-shadow:0 0 12px #e2d4a77a}100%{opacity:1;text-shadow:none}}
 .dtc-ref-progress{position:absolute;right:0;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:clamp(8px,1.5cqh,17px);pointer-events:none;}.dtc-ref-progress i{width:4px;height:4px;border-radius:50%;background:#b5a34b55;transition:background .3s,box-shadow .3s,transform .3s;}.dtc-ref-progress i.is-active{background:var(--ref-champagne);box-shadow:0 0 10px #e2d4a799;transform:scale(1.55);}.dtc-ref-progress i.is-end{border-radius:0;transform:rotate(45deg);}.dtc-ref-progress i.is-end.is-active{transform:rotate(45deg) scale(1.55);}
 .dtc-ref-hint{display:flex;flex-direction:column;align-items:center;gap:5px;color:#b5aa7d;font-size:var(--type-s);line-height:1.25;min-height:30px;}.dtc-ref-arrow{animation:dtc-ref-arrow 2.5s ease-in-out infinite;}@keyframes dtc-ref-arrow{0%,100%{opacity:.5;transform:translateY(0)}50%{opacity:1;transform:translateY(3px)}}
 .dtc-ref-closing h1{font-style:normal;}.dtc-ref-final-line{font-family:var(--font-display),Georgia,serif;font-size:clamp(20px,min(2.9cqw,4.5cqh),48px);font-style:italic;text-transform:none;color:#c4b47a;line-height:1.2;margin:0;}.dtc-ref-credits{display:flex;flex-direction:column;gap:7px;font-size:var(--type-s);color:#b5aa91;letter-spacing:.08em;line-height:1.4;}.dtc-ref-credits p{margin:0;}.dtc-ref-eject{display:inline-block;border:1px solid #b5a34b88;padding:12px 23px;color:var(--ref-champagne);background:#b5a34b0a;text-decoration:none;transition:background .2s,border-color .2s;}.dtc-ref-eject:hover,.dtc-ref-eject:focus-visible{background:#b5a34b22;border-color:var(--ref-champagne);}
 @media(max-width:900px){.dtc-ref-shell{top:calc(95px + var(--pad-y));bottom:calc(58px + var(--pad-y));left:var(--margin);right:var(--margin);gap:9px;}.dtc-ref-stop{padding-inline:18px;}}
 @media(max-width:700px){.dtc-ref-shell{top:calc(70px + var(--pad-y));bottom:calc(45px + var(--pad-y));}.dtc-ref-prompt,.dtc-ref-closing h1{font-size:clamp(26px,7.3vw,40px);}.dtc-ref-response{min-height:110px;}.dtc-ref-composition,.dtc-ref-closing{gap:15px;}.dtc-ref-kicker,.dtc-ref-number{font-size:10px;letter-spacing:.05em;}.dtc-ref-progress{right:1px;}}
-@media(prefers-reduced-motion:reduce){.dtc-ref-arrow{animation:none;}.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-word{animation:none;opacity:1;}.dtc-ref-composition,.dtc-ref-closing,.dtc-ref-progress i{transition:none;}}
+@media(prefers-reduced-motion:reduce){.dtc-ref-arrow{animation:none;}.dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-word{animation:none;opacity:1;}.dtc-ref-composition,.dtc-ref-closing,.dtc-ref-progress i{transition:none;}}
 
 /* V9.28 — Reflection-only finishing pass. */
 /* Preserve the one-shot entrance; illuminate headings word by word indefinitely afterwards. */
-.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-prompt .dtc-ref-word,
-.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-closing h1 .dtc-ref-word,
-.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-final-line .dtc-ref-word{
+.dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-prompt .dtc-ref-word,
+.dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-closing h1 .dtc-ref-word,
+.dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-final-line .dtc-ref-word{
  animation:dtc-ref-word-light .95s ease var(--ref-delay,0ms) 1 both,dtc-ref-heading-wave 4.6s ease-in-out var(--ref-wave-delay,2300ms) infinite;
 }
 @keyframes dtc-ref-heading-wave{0%,23%,100%{color:inherit;text-shadow:none;}9%{color:#fff5d8;text-shadow:0 0 5px #ffe7a7b0,0 0 13px #e5c66b85;}}
-.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-closing h1 .dtc-ref-word,
-.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-final-line .dtc-ref-word{
+.dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-closing h1 .dtc-ref-word,
+.dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-final-line .dtc-ref-word{
  animation-name:dtc-ref-word-light,dtc-ref-finale-wave;animation-duration:.95s,3.6s;
 }
 @keyframes dtc-ref-finale-wave{0%,31%,100%{color:inherit;text-shadow:none;}11%{color:#fff9e5;text-shadow:0 0 5px #fff4c4,0 0 13px #f5d777db,0 0 25px #c9a846a0;}}
@@ -236,7 +236,7 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 /* Keep the credits and closing composition in place while making Eject obvious. */
 .dtc-ref-eject{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:42px;padding:10px 24px;border:1px solid #e2d4a7b0;background:#e2d4a7;color:#18160f;font-weight:600;letter-spacing:.065em;box-shadow:0 0 12px #b5a34b22;transition:background .2s,color .2s,border-color .2s,box-shadow .2s;}
 .dtc-ref-eject::before{display:none;}.dtc-ref-eject:hover,.dtc-ref-eject:focus-visible{background:#fff2cc;color:#14120e;border-color:#fff2cc;box-shadow:0 0 16px #e2d4a766;}.dtc-ref-eject:focus-visible{outline:2px solid #fff2cc;outline-offset:4px;}.dtc-ref-eject-icon{font-size:1.25em;line-height:1;}
-@media(prefers-reduced-motion:reduce){.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-word{animation:none!important;opacity:1;}}
+@media(prefers-reduced-motion:reduce){.dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-word{animation:none!important;opacity:1;}}
 
 /* V9.29 — Stable, finite hover bursts for the shared chrome and Reflection eject.
    Never transform, clip or mask the hit target: those changes retrigger :hover. */
@@ -602,11 +602,11 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
 /* V10.5 — Reflection response emphasis only. Preserve existing CRT and scroll transitions. */
 .dtc-ref-response .dtc-ref-emphasis{color:var(--ref-champagne);font-weight:600;}
 .dtc-ref-response .dtc-ref-italic{font-style:italic;}
-.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-response .dtc-ref-last-word{
+.dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-response .dtc-ref-last-word{
  animation:dtc-ref-word-light .95s ease var(--ref-delay,0ms) 1 both,dtc-ref-finale-wave 3.6s ease-in-out var(--ref-wave-delay,2300ms) infinite;
 }
 @media(prefers-reduced-motion:reduce){
- .dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-response .dtc-ref-last-word{animation:none!important;opacity:1;}
+ .dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-response .dtc-ref-last-word{animation:none!important;opacity:1;}
 }
 
 /* V10.6 — reveal the heading, then the response, then the original looping illumination. */
@@ -615,14 +615,41 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
  45%{opacity:1;text-shadow:0 0 12px #e2d4a77a}
  100%{opacity:1;text-shadow:none}
 }
-.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-response .dtc-ref-word{
+.dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-response .dtc-ref-word{
  animation-name:dtc-ref-sequential-light;
 }
-.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-prompt .dtc-ref-word{
+.dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-prompt .dtc-ref-word{
  animation-name:dtc-ref-sequential-light,dtc-ref-heading-wave;
 }
-.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-response .dtc-ref-last-word,
-.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-closing h1 .dtc-ref-word,
-.dtc-ref-view.is-ready .dtc-ref-stop.is-active .dtc-ref-final-line .dtc-ref-word{
+.dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-response .dtc-ref-last-word,
+.dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-closing h1 .dtc-ref-word,
+.dtc-ref-view.is-ready .dtc-ref-stop:is(.is-active,.is-departing) .dtc-ref-final-line .dtc-ref-word{
  animation-name:dtc-ref-sequential-light,dtc-ref-finale-wave;
+}
+
+/* V10.7: inactive compositions remain hidden until they are selected.
+   Departing words keep their current animations until the panel fades away. */
+.dtc-ref-composition,.dtc-ref-closing{
+ opacity:0;visibility:hidden;transition:opacity .65s ease,visibility 0s linear .65s;
+}
+.dtc-ref-stop.is-active .dtc-ref-composition,.dtc-ref-stop.is-active .dtc-ref-closing{
+ opacity:1;visibility:visible;transition:opacity .65s ease,visibility 0s linear 0s;
+}
+.dtc-ref-stop:not(.is-active):not(.is-departing) .dtc-ref-word,
+.dtc-ref-view:not(.is-ready) .dtc-ref-word{opacity:0;}
+@media(prefers-reduced-motion:reduce){
+ .dtc-ref-composition,.dtc-ref-closing{transition:none;}
+}
+/* Date occupies the old email slot; maintain chrome alignment on smaller screens. */
+@media(min-width:701px) and (max-width:1024px){
+ .vhs-head,.vhs-foot{--nav-gap:calc((var(--source-ch,12) + 8 - var(--first-ch,7) - 7) * (1ch - .04em) + 16px);}
+ .vhs-nav{width:calc((var(--source-ch,12) + 8) * (1ch - .04em) + 16px);}
+ .vhs-foot>.vhs-source{right:calc(8ch - .32em + 16px);}
+}
+@media(max-width:700px){
+ .vhs-home{right:calc(var(--margin) + 12 * (1ch - .04em) + 16px + 24px);}
+ .vhs .vhs-foot{grid-template-columns:auto auto 1fr auto;column-gap:clamp(5px,1vw,12px);}
+ .vhs .vhs-foot>.vhs-bw{grid-area:1/2;justify-self:center;}
+ .vhs .vhs-foot>.vhs-source{grid-area:1/3;justify-self:center;}
+ .vhs .vhs-foot>.vhs-date{grid-area:1/4;justify-self:end;}
 }

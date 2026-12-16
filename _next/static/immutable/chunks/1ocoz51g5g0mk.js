@@ -159,7 +159,8 @@ const dtcReflectionData=[
  }
 ];
 function DtcReflection(){
- const root=(0,a.useRef)(null),scroll=(0,a.useRef)(null),[active,setActive]=(0,a.useState)(0),ready=(0,v.useScreenReady)();
+ const root=(0,a.useRef)(null),scroll=(0,a.useRef)(null),[motion,setMotion]=(0,a.useState)({active:0,departing:-1,epochs:{0:1}}),ready=(0,v.useScreenReady)();
+ const active=motion.active;
  (0,x.useBend)(root);
  (0,a.useEffect)(()=>{document.title="The Reflection | Digital Time Capsule";},[]);
  (0,a.useEffect)(()=>{
@@ -167,14 +168,14 @@ function DtcReflection(){
   let last=0,lockedUntil=0,acc=0,frame=0,latched=false;
   const reduced=()=>window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const nearest=()=>panels.reduce((best,p,i)=>Math.abs(p.offsetTop-el.scrollTop)<Math.abs(panels[best].offsetTop-el.scrollTop)?i:best,0);
-  const sync=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>setActive(nearest()));};
+  const sync=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{const next=nearest();setMotion(prev=>next===prev.active?prev:{active:next,departing:prev.active,epochs:{...prev.epochs,[next]:(prev.epochs[next]||0)+1}});});};
   const go=idx=>{const i=Math.max(0,Math.min(panels.length-1,idx)),p=panels[i],max=Math.max(0,el.scrollHeight-el.clientHeight);const top=i===panels.length-1&&p.offsetHeight<=el.clientHeight+3?max:Math.min(max,p.offsetTop);el.scrollTo({top,behavior:reduced()?"auto":"smooth"});};
   const wheel=e=>{if(e.ctrlKey||Math.abs(e.deltaY)<Math.abs(e.deltaX))return;const i=nearest(),p=panels[i];if(!p)return;const atEnd=i===panels.length-1;if(atEnd&&e.deltaY>0&&el.scrollTop>=el.scrollHeight-el.clientHeight-2){e.preventDefault();return;}if(p.offsetHeight>el.clientHeight+3)return;e.preventDefault();const now=performance.now();if(now-last>180){acc=0;latched=false;}last=now;if(now<lockedUntil||latched)return;acc+=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?el.clientHeight:1);if(Math.abs(acc)<25)return;const dir=Math.sign(acc);acc=0;latched=true;lockedUntil=now+720;go(i+dir);};
   const key=e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.target?.closest?.("a,button,input,textarea,select,[contenteditable],.vhs-about,.pj-zoom"))return;if(document.querySelector(".vhs-about,.pj-zoom"))return;let idx=nearest();if(e.key==="Home")idx=0;else if(e.key==="End")idx=panels.length-1;else if(["ArrowDown","PageDown","ArrowUp","PageUp"," "].includes(e.key))idx+=e.key==="ArrowUp"||e.key==="PageUp"||(e.key===" "&&e.shiftKey)?-1:1;else return;if(panels[nearest()].offsetHeight>el.clientHeight+3&&["ArrowDown","ArrowUp"," "].includes(e.key))return;e.preventDefault();go(idx);};
   el.addEventListener("scroll",sync,{passive:true});el.addEventListener("wheel",wheel,{passive:false});window.addEventListener("keydown",key);
   return()=>{el.removeEventListener("scroll",sync);el.removeEventListener("wheel",wheel);window.removeEventListener("keydown",key);cancelAnimationFrame(frame);};
  },[]);
- const J=(tag,props,...children)=>(0,a.createElement)(tag,props,...children),num=i=>String(i+1).padStart(2,"0"),end=active===dtcReflectionData.length;
+ const J=(tag,props,...children)=>(0,a.createElement)(tag,props,...children),num=i=>String(i+1).padStart(2,"0"),end=active===dtcReflectionData.length,phase=i=>active===i?" is-active":motion.departing===i?" is-departing":"",epoch=i=>motion.epochs[i]||0;
  const wordCount=text=>text.replace(/\*/g,"").trim().split(/\s+/).filter(Boolean).length;
  const sequence=(heading,body)=>{
   const bodyStart=Math.max(0,wordCount(heading)-1)*75+950+120;
@@ -201,12 +202,12 @@ function DtcReflection(){
   J("section",{className:"dtc-ref-shell","aria-label":"The Reflection"},
    J("div",{className:"dtc-ref-kicker"},"DTC / RECORD 06 / FINAL REFLECTION"),
    J("div",{ref:scroll,className:"dtc-ref-scroll",tabIndex:0,"aria-label":"Scroll through seven reflections and the closing sequence"},
-    ...dtcReflectionData.map((item,i)=>{const timing=sequence(item.prompt,item.response);return J("section",{key:i,className:"dtc-ref-stop"+(active===i?" is-active":""),"aria-label":"Reflection "+num(i)},J("div",{className:"dtc-ref-composition"},
+    ...dtcReflectionData.map((item,i)=>{const timing=sequence(item.prompt,item.response);return J("section",{key:i,className:"dtc-ref-stop"+phase(i),"aria-label":"Reflection "+num(i)},J("div",{className:"dtc-ref-composition"},
      J("p",{className:"dtc-ref-number"},"REFLECTION "+num(i)+" / 07"),
-     J("h1",{className:"dtc-ref-prompt"},words(item.prompt,0,timing.waveStart)),J("div",{className:"dtc-ref-rule","aria-hidden":true}),
-     J("div",{className:"dtc-ref-response"},item.response?J("p",null,responseWords(item.response,i===dtcReflectionData.length-1,timing)):J("p",{className:"dtc-ref-placeholder"},"Reflection response to be added."))));}),
-    J("section",{className:"dtc-ref-stop dtc-ref-end"+(end?" is-active":""),"aria-label":"Transmission complete"},J("div",{className:"dtc-ref-closing"},
-     J("p",{className:"dtc-ref-number"},"TRANSMISSION COMPLETE"),J("h1",null,words(closingHeading,0,closingSequence.waveStart)),J("p",{className:"dtc-ref-final-line"},words(closingBody,closingSequence.bodyStart,closingSequence.waveStart)),J("div",{className:"dtc-ref-rule","aria-hidden":true}),
+     J("h1",{key:"prompt-"+epoch(i),className:"dtc-ref-prompt"},words(item.prompt,0,timing.waveStart)),J("div",{className:"dtc-ref-rule","aria-hidden":true}),
+     J("div",{key:"response-"+epoch(i),className:"dtc-ref-response"},item.response?J("p",null,responseWords(item.response,i===dtcReflectionData.length-1,timing)):J("p",{className:"dtc-ref-placeholder"},"Reflection response to be added."))));}),
+    J("section",{className:"dtc-ref-stop dtc-ref-end"+phase(dtcReflectionData.length),"aria-label":"Transmission complete"},J("div",{className:"dtc-ref-closing"},
+     J("p",{className:"dtc-ref-number"},"TRANSMISSION COMPLETE"),J("h1",{key:"closing-"+epoch(dtcReflectionData.length)},words(closingHeading,0,closingSequence.waveStart)),J("p",{key:"closing-body-"+epoch(dtcReflectionData.length),className:"dtc-ref-final-line"},words(closingBody,closingSequence.bodyStart,closingSequence.waveStart)),J("div",{className:"dtc-ref-rule","aria-hidden":true}),
      J("div",{className:"dtc-ref-credits"},J("p",null,"DIGITAL TIME CAPSULE"),J("p",null,"ARCHIVED IN 2026 — PRESERVED FOR 2050"),J("p",null,"CREATED BY LANDON ISBELL")),
      J(c.default,{href:"/",className:"dtc-ref-eject","aria-label":"Eject tape and return home"},J("span",{className:"dtc-ref-eject-icon","aria-hidden":true},"⏏"),"EJECT TAPE")))),
    J("div",{className:"dtc-ref-progress","aria-hidden":true},...Array.from({length:8},(_,i)=>J("i",{key:i,className:(i===active?"is-active ":"")+(i===7?"is-end":"")}))),
