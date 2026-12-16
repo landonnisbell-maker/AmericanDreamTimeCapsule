@@ -764,28 +764,6 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
  .vhs.dtc-welcome-released .arc-flat-capture{animation:none;opacity:1;visibility:visible;transform:none;translate:none;}
 }
 
-/* V10.10 — the welcome is lit text on an otherwise powered-off tube.
-   The native loader and all other pages retain their existing screen treatment. */
-.vhs > .dtc-welcome.is-visible,
-.vhs > .dtc-welcome.is-exiting{
- background:#010102;
-}
-/* The glass image contributes the grey screen glow independently of the
-   background. Suppress that glow, along with the active RGB/scanline layers. */
-.tv:has(> .vhs > .dtc-welcome.is-visible) > .tv-glass{
- filter:brightness(.18);opacity:.55;
-}
-.vhs:has(> .dtc-welcome.is-visible) > .vhs-crt{
- opacity:.08;
-}
-/* Restore the original glass and live CRT exactly as the welcome fades away. */
-.tv:has(> .vhs > .dtc-welcome.is-exiting) > .tv-glass{
- filter:brightness(1);opacity:1;
- transition:filter .65s ease,opacity .65s ease;
-}
-.vhs:has(> .dtc-welcome.is-exiting) > .vhs-crt{
- opacity:1;transition:opacity .65s ease;
-}
 /* Retain the completed entrance as the first animation in the list, so a
    hover cannot reset its delay or hide the control on mouseout. The second
    animation is the same full-strength, finite glitch used by Eject Tape. */
@@ -801,39 +779,61 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
  .dtc-welcome.is-visible .dtc-welcome-enter:hover:not(:disabled){animation:none;opacity:1;visibility:visible;transform:none;}
 }
 
-/* DTC V10.11 — seamless black perimeter on every CRT page.
-   The outer matte and document use the same black. An opaque-to-transparent
-   edge fade covers the exact glass/content inset, softening the rectangle
-   without changing the inner screen, imagery, scanlines, or navigation. */
-html:has(.tv),body:has(.tv),.tv{background-color:#000;}
+/* DTC V10.12 — independent tube illumination and physical glass.
+   The original frame texture must stay ABOVE the edge vignette: the previous
+   full-screen overlay was obscuring the thin curved highlights, especially
+   on smaller displays. The underlying image and all content stay unchanged. */
+html,body,.tv{background-color:#000;}
 .tv::after{
- content:"";position:absolute;inset:0;z-index:61;pointer-events:none;
+ content:"";position:absolute;inset:0;z-index:59;pointer-events:none;
+ /* Solid black to the precise native screen inset, then a short, smooth
+    feather INSIDE the glass. Use the shorter viewport axis for equal-looking
+    edge softness at different screen sizes and aspect ratios. */
  background:
-  linear-gradient(to right,#000 0 2.7%,#000b 3.5%,#0005 4.7%,transparent 6.4%),
-  linear-gradient(to left,#000 0 2.7%,#000b 3.5%,#0005 4.7%,transparent 6.4%),
-  linear-gradient(to bottom,#000 0 2.9%,#000b 3.7%,#0005 4.9%,transparent 6.6%),
-  linear-gradient(to top,#000 0 2.9%,#000b 3.7%,#0005 4.9%,transparent 6.6%),
-  radial-gradient(ellipse farthest-corner at center,transparent 73%,#0002 91%,#0005 100%);
+  linear-gradient(to right,#000 0 2.4%,#000b calc(2.4% + .4vmin),#0003 calc(2.4% + 1.2vmin),transparent calc(2.4% + 2vmin)),
+  linear-gradient(to left,#000 0 2.4%,#000b calc(2.4% + .4vmin),#0003 calc(2.4% + 1.2vmin),transparent calc(2.4% + 2vmin)),
+  linear-gradient(to bottom,#000 0 2.6%,#000b calc(2.6% + .4vmin),#0003 calc(2.6% + 1.2vmin),transparent calc(2.6% + 2vmin)),
+  linear-gradient(to top,#000 0 2.6%,#000b calc(2.6% + .4vmin),#0003 calc(2.6% + 1.2vmin),transparent calc(2.6% + 2vmin));
 }
-@media(max-width:700px){
- .tv::after{
-  background:
-   linear-gradient(to right,#000 0 2.7%,#0008 3.4%,transparent 4.8%),
-   linear-gradient(to left,#000 0 2.7%,#0008 3.4%,transparent 4.8%),
-   linear-gradient(to bottom,#000 0 2.9%,#0008 3.6%,transparent 5%),
-   linear-gradient(to top,#000 0 2.9%,#0008 3.6%,transparent 5%);
- }
+.tv > .tv-glass{
+ /* Keep the native curved glass in front of the fade. Feather ONLY the
+    rectangular outermost pixels of its image; the physical raised rim
+    remains visible. Relative stops follow the image at every resolution. */
+ z-index:60;
+ background-image:url("../../../../brand/tv-glass.webp");
+ border-radius:1.6% / 2.8%;
+ -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 .16%,#000 99.84%,transparent 100%),linear-gradient(180deg,transparent 0,#000 .20%,#000 99.80%,transparent 100%);
+ mask-image:linear-gradient(90deg,transparent 0,#000 .16%,#000 99.84%,transparent 100%),linear-gradient(180deg,transparent 0,#000 .20%,#000 99.80%,transparent 100%);
+ -webkit-mask-composite:source-in;
+ mask-composite:intersect;
+ transition:filter .65s ease,opacity .65s ease;
 }
-/* The welcome genuinely turns off the glass/CRT rather than leaving faint
-   versions of those layers. Keep the native loading screen as-is. */
-.vhs:has(> .dtc-welcome.is-visible),
-.vhs > .dtc-welcome.is-visible,
-.vhs > .dtc-welcome.is-exiting{background-color:#000;}
-.tv:has(> .vhs > .dtc-welcome.is-visible) > .tv-glass,
-.vhs:has(> .dtc-welcome.is-visible) > .vhs-crt{opacity:0;}
-/* When Enter is pressed, the existing welcome fade reveals the ordinary
-   screen underneath as the original CRT and glass fade back in. */
+/* Pending loading, loader fade and visible welcome use IDENTICAL dark
+   surfaces. This includes the server-rendered initial pending markup,
+   before the JS entry sequence runs. Do not change the normal page colors. */
+.vhs:has(> :is(.dtc-welcome.is-pending,.dtc-welcome.is-visible,.vhs-loader:not(.is-out))),
+.vhs > .dtc-welcome:is(.is-pending,.is-visible,.is-exiting),
+.vhs > .vhs-loader{background-color:#000;}
+/* The tube is dark, but the original glass still catches light; gently
+   emphasize its low-luminance rim so it is not lost in darker displays.
+   Reduce the electronic pixel/roll effect, not the glass. */
+.tv:has(> .vhs > :is(.dtc-welcome.is-pending,.dtc-welcome.is-visible,.vhs-loader:not(.is-out))) > .tv-glass{
+ filter:brightness(1.55);opacity:1;
+}
+.vhs:has(> :is(.dtc-welcome.is-pending,.dtc-welcome.is-visible,.vhs-loader:not(.is-out))) > .vhs-crt{
+ opacity:.15;
+}
+/* Enter restores actual screen illumination without a cut, while the same
+   continuous physical outline remains visible throughout. */
 .vhs:has(> .dtc-welcome.is-exiting){transition:background-color .65s ease;}
+.tv:has(> .vhs > .dtc-welcome.is-exiting) > .tv-glass{
+ filter:brightness(1);opacity:1;
+}
+.vhs:has(> .dtc-welcome.is-exiting) > .vhs-crt{
+ opacity:1;transition:opacity .65s ease;
+}
 @media(prefers-reduced-motion:reduce){
- .vhs:has(> .dtc-welcome.is-exiting){transition:none;}
+ .tv > .tv-glass,
+ .vhs:has(> .dtc-welcome.is-exiting),
+ .vhs:has(> .dtc-welcome.is-exiting) > .vhs-crt{transition:none;}
 }
