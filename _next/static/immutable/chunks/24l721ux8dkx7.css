@@ -824,7 +824,7 @@ html,body,.tv{background-color:#000;}
 /* Standby tube: just one smooth rim on exact black. No texture, image
    noise, noisy screen reflections, scanlines or rolling CRT illumination. */
 .tv > .tv-glass::after{
- background:linear-gradient(180deg,#323232 0%,#232323 32%,#242424 72%,#2b2b2b 100%);
+ background:linear-gradient(180deg,#252525 0%,#1a1a1a 32%,#1b1b1b 72%,#202020 100%);
  -webkit-mask-image:var(--dtc-lens-standby);
  mask-image:var(--dtc-lens-standby);
  opacity:0;
@@ -879,3 +879,20 @@ html,body,.tv{background-color:#000;}
 }
 /* CRT strengths, vignette, roll, glass, startup states, and flicker remain
    in their original rules. No layout or navigation geometry is changed. */
+
+/* DTC V10.15 — center the introductory Subject copy within its original
+   left-hand column, without shifting the track, portrait or timeline.
+   Keep the existing text wrap, vertical placement and native CRT warp.
+   The stacked mobile/tablet layout retains its existing alignment. */
+@media(min-width:1025px){
+ .pj-intro[aria-label="The Subject"]{
+  --dtc-subject-intro-inset:max(0px,calc((100% - 539 * var(--u)) / 2));
+ }
+ .pj-intro[aria-label="The Subject"] .pj-meta,
+ .pj-intro[aria-label="The Subject"] .pj-story{
+  left:var(--dtc-subject-intro-inset);
+ }
+ .pj-intro[aria-label="The Subject"] .pj-story{
+  width:calc(100% - var(--dtc-subject-intro-inset));
+ }
+}
