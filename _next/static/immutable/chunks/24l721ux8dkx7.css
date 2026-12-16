@@ -763,3 +763,40 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
  .dtc-welcome-word,.dtc-welcome-word.dtc-welcome-shine,.dtc-welcome-rule,.dtc-welcome .dtc-welcome-enter,
  .vhs.dtc-welcome-released .arc-flat-capture{animation:none;opacity:1;visibility:visible;transform:none;translate:none;}
 }
+
+/* V10.10 — the welcome is lit text on an otherwise powered-off tube.
+   The native loader and all other pages retain their existing screen treatment. */
+.vhs > .dtc-welcome.is-visible,
+.vhs > .dtc-welcome.is-exiting{
+ background:#010102;
+}
+/* The glass image contributes the grey screen glow independently of the
+   background. Suppress that glow, along with the active RGB/scanline layers. */
+.tv:has(> .vhs > .dtc-welcome.is-visible) > .tv-glass{
+ filter:brightness(.18);opacity:.55;
+}
+.vhs:has(> .dtc-welcome.is-visible) > .vhs-crt{
+ opacity:.08;
+}
+/* Restore the original glass and live CRT exactly as the welcome fades away. */
+.tv:has(> .vhs > .dtc-welcome.is-exiting) > .tv-glass{
+ filter:brightness(1);opacity:1;
+ transition:filter .65s ease,opacity .65s ease;
+}
+.vhs:has(> .dtc-welcome.is-exiting) > .vhs-crt{
+ opacity:1;transition:opacity .65s ease;
+}
+/* Retain the completed entrance as the first animation in the list, so a
+   hover cannot reset its delay or hide the control on mouseout. The second
+   animation is the same full-strength, finite glitch used by Eject Tape. */
+@media(hover:hover) and (pointer:fine){
+ .dtc-welcome.is-visible .dtc-welcome-enter:hover:not(:disabled){
+  animation:dtc-welcome-button-in .75s ease var(--welcome-button-delay,0ms) both,
+            dtc-full-hover var(--dtc-hover-ms,360ms) step-end 1 normal none;
+ }
+}
+@media(prefers-reduced-motion:reduce){
+ .tv:has(> .vhs > .dtc-welcome.is-exiting) > .tv-glass,
+ .vhs:has(> .dtc-welcome.is-exiting) > .vhs-crt{transition:none;}
+ .dtc-welcome.is-visible .dtc-welcome-enter:hover:not(:disabled){animation:none;opacity:1;visibility:visible;transform:none;}
+}

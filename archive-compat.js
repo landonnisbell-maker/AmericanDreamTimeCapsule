@@ -36,7 +36,7 @@ window.addEventListener('load',()=>{const run=()=>{for(const p of Object.keys(fl
 /* V9.30 — original-strength glitch, rendered as paint-only SVG filter frames.
    Filters never alter the control's hit testing or layout. */
 ;(()=>{
- const selector='.vhs-head a,.vhs-head button,.vhs-foot a,.vhs-foot button,.dtc-ref-view .dtc-ref-eject';
+ const selector='.vhs-head a,.vhs-head button,.vhs-foot a,.vhs-foot button,.dtc-ref-view .dtc-ref-eject,.dtc-welcome .dtc-welcome-enter';
  const ns='http://www.w3.org/2000/svg';
  function install(){
   if(document.getElementById('dtc-hover-filters'))return;
