@@ -690,3 +690,76 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
  .dtc-ref-scroll > .dtc-ref-stop:nth-child(7):not(.dtc-ref-end) .dtc-ref-prompt{font-size:clamp(22px,4.6cqh,36px);}
  .dtc-ref-scroll > .dtc-ref-stop:nth-child(7):not(.dtc-ref-end) .dtc-ref-response p{font-size:clamp(13px,2.25cqh,17px);line-height:1.35;}
 }
+
+/* V10.9 — cinematic Home-only welcome. The native loader/CRT stay above the
+   dark welcome panel and the original deck keeps warming up underneath. */
+.vhs.dtc-welcome-gated .vhs-canvas{z-index:1;opacity:0;pointer-events:none;}
+.vhs.dtc-welcome-gated .vhs-head,
+.vhs.dtc-welcome-gated .vhs-foot,
+.vhs.dtc-welcome-gated .vhs-caption,
+.vhs.dtc-welcome-gated .cursor-caption{visibility:hidden;pointer-events:none;}
+.dtc-welcome{
+ position:absolute;inset:0;z-index:23;box-sizing:border-box;display:flex;align-items:center;justify-content:center;
+ overflow:auto;overscroll-behavior:contain;scrollbar-width:none;padding:clamp(18px,4.5cqh,52px) clamp(16px,6cqw,90px);
+ background:#080809;color:#f1f0ed;opacity:1;transition:opacity .65s ease;cursor:default;outline:none;text-transform:none;letter-spacing:0;text-align:center;
+}
+.dtc-welcome::-webkit-scrollbar{display:none;}
+.dtc-welcome.is-exiting{opacity:0;pointer-events:none;}
+.dtc-welcome-content{
+ width:min(100%,940px);margin:auto;display:flex;flex-direction:column;align-items:center;
+ gap:clamp(12px,2.1cqh,25px);font-family:var(--font-display),Georgia,serif;
+}
+.dtc-welcome-kicker,.dtc-welcome-title,.dtc-welcome-copy,.dtc-welcome-question{margin:0;}
+.dtc-welcome-kicker{font:500 var(--type-s)/1.3 var(--font-mono),monospace;letter-spacing:.12em;color:#aaa9ad;text-transform:uppercase;}
+.dtc-welcome-title{
+ font-size:clamp(29px,min(4cqw,6.6cqh),72px);font-weight:400;font-style:italic;line-height:1.1;letter-spacing:-.025em;text-wrap:balance;color:#e5e4e7;
+}
+.dtc-welcome-copy{width:min(100%,780px);font-size:clamp(16px,min(1.48cqw,2.5cqh),26px);font-weight:400;line-height:1.48;color:#d4d3d6;}
+.dtc-welcome-question{
+ max-width:100%;font-size:clamp(21px,min(2.2cqw,3.7cqh),42px);font-weight:400;font-style:italic;line-height:1.2;text-wrap:balance;color:#efeff0;
+}
+.dtc-welcome-rule{
+ flex:none;width:clamp(65px,10cqw,140px);height:1px;background:linear-gradient(90deg,transparent,#babcce88,transparent);
+ animation:dtc-welcome-rule-in .75s ease var(--welcome-rule-delay,0ms) both;
+}
+.dtc-welcome-word{display:inline-block;opacity:0;animation:dtc-welcome-light .63s ease var(--welcome-delay,0ms) both;}
+.dtc-welcome-word.dtc-welcome-shine{
+ animation:dtc-welcome-light .63s ease var(--welcome-delay,0ms) both,dtc-welcome-silver-wave 4.8s ease-in-out var(--welcome-wave-delay,0ms) infinite;
+}
+@keyframes dtc-welcome-light{0%{opacity:0;text-shadow:none}48%{opacity:1;text-shadow:0 0 11px #e7edf8a0}100%{opacity:1;text-shadow:none}}
+@keyframes dtc-welcome-silver-wave{0%,26%,100%{color:inherit;text-shadow:none}10%{color:#fff;text-shadow:0 0 6px #fff,0 0 16px #d8e6ffa8,0 0 29px #d5ddf066}}
+@keyframes dtc-welcome-rule-in{from{opacity:0;transform:scaleX(.2)}to{opacity:1;transform:scaleX(1)}}
+.dtc-welcome .dtc-welcome-enter{
+ appearance:none;display:inline-flex;align-items:center;justify-content:center;flex:none;min-height:42px;
+ border:1px solid #b9bdca7c;background:#d9dbe30b;color:#dddfe5;font:500 var(--type-s)/1.25 var(--font-mono),monospace;
+ letter-spacing:.09em;cursor:pointer;text-transform:uppercase;padding:11px 22px;
+ transition:background .2s,border-color .2s,color .2s,box-shadow .2s;
+ animation:dtc-welcome-button-in .75s ease var(--welcome-button-delay,0ms) both;
+}
+.dtc-welcome .dtc-welcome-enter:hover,.dtc-welcome .dtc-welcome-enter:focus-visible{border-color:#fff;background:#dce2f325;color:#fff;box-shadow:0 0 17px #e7ecff38;}
+.dtc-welcome .dtc-welcome-enter:focus-visible{outline:2px solid #fff;outline-offset:4px;}
+.dtc-welcome .dtc-welcome-enter:disabled{cursor:default;pointer-events:none;}
+@keyframes dtc-welcome-button-in{0%{opacity:0;visibility:hidden;transform:translateY(5px)}100%{opacity:1;visibility:visible;transform:translateY(0)}}
+/* Flat fallback has no built-in entrance; preserve its layout and fade it in only
+   when leaving the first welcome, not on internal navigation. */
+.vhs.dtc-welcome-released .arc-flat-capture{animation:dtc-welcome-flat-in .95s ease .4s both;}
+@keyframes dtc-welcome-flat-in{from{opacity:0;translate:0 22px}to{opacity:1;translate:0 0}}
+@media(max-width:700px){
+ .dtc-welcome{padding:18px clamp(14px,5cqw,30px);}
+ .dtc-welcome-content{gap:13px;}
+ .dtc-welcome-title{font-size:clamp(28px,7.4cqw,41px);}
+ .dtc-welcome-copy{font-size:clamp(15px,3.6cqw,19px);line-height:1.4;}
+ .dtc-welcome-question{font-size:clamp(21px,5.3cqw,30px);}
+ .dtc-welcome-kicker{letter-spacing:.05em;}
+}
+@media(max-height:600px) and (min-width:701px){
+ .dtc-welcome-content{gap:10px;}
+ .dtc-welcome-title{font-size:clamp(26px,6cqh,40px);}
+ .dtc-welcome-copy{font-size:clamp(14px,2.6cqh,19px);}
+ .dtc-welcome-question{font-size:clamp(18px,4cqh,28px);}
+}
+@media(prefers-reduced-motion:reduce){
+ .dtc-welcome,.dtc-welcome .dtc-welcome-enter{transition:none;}
+ .dtc-welcome-word,.dtc-welcome-word.dtc-welcome-shine,.dtc-welcome-rule,.dtc-welcome .dtc-welcome-enter,
+ .vhs.dtc-welcome-released .arc-flat-capture{animation:none;opacity:1;visibility:visible;transform:none;translate:none;}
+}
