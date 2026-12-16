@@ -653,3 +653,40 @@ body.neuemontreal_705b3d90-module__U6r8ya__variable{--font-neue-montreal:Arial, 
  .vhs .vhs-foot>.vhs-source{grid-area:1/3;justify-self:center;}
  .vhs .vhs-foot>.vhs-date{grid-area:1/4;justify-self:end;}
 }
+
+/* V10.8 — Fit the seventh reflection in a single snap stop.
+   Use available horizontal space rather than clipping the closing sentence
+   or compressing every Reflection screen. */
+.dtc-ref-scroll > .dtc-ref-stop:nth-child(7):not(.dtc-ref-end){
+ padding-block:clamp(8px,1.25cqh,18px);
+}
+.dtc-ref-scroll > .dtc-ref-stop:nth-child(7):not(.dtc-ref-end) .dtc-ref-composition{
+ width:min(100%,1200px);
+ gap:clamp(8px,1.5cqh,18px);
+}
+.dtc-ref-scroll > .dtc-ref-stop:nth-child(7):not(.dtc-ref-end) .dtc-ref-prompt{
+ font-size:clamp(24px,min(3.5cqw,5.8cqh),64px);
+ line-height:1.1;
+}
+.dtc-ref-scroll > .dtc-ref-stop:nth-child(7):not(.dtc-ref-end) .dtc-ref-response{
+ width:min(100%,1040px);
+ min-height:0;
+}
+.dtc-ref-scroll > .dtc-ref-stop:nth-child(7):not(.dtc-ref-end) .dtc-ref-response p{
+ line-height:1.45;
+ font-size:clamp(14px,min(1.45cqw,2.4cqh),25px);
+}
+@media(max-width:700px){
+ .dtc-ref-scroll > .dtc-ref-stop:nth-child(7):not(.dtc-ref-end) .dtc-ref-prompt{
+  font-size:clamp(22px,6.5vw,36px);
+ }
+ .dtc-ref-scroll > .dtc-ref-stop:nth-child(7):not(.dtc-ref-end) .dtc-ref-response p{
+  font-size:clamp(14px,3.5vw,17px);
+  line-height:1.4;
+ }
+}
+@media(max-height:650px) and (min-width:701px){
+ .dtc-ref-scroll > .dtc-ref-stop:nth-child(7):not(.dtc-ref-end) .dtc-ref-composition{gap:8px;}
+ .dtc-ref-scroll > .dtc-ref-stop:nth-child(7):not(.dtc-ref-end) .dtc-ref-prompt{font-size:clamp(22px,4.6cqh,36px);}
+ .dtc-ref-scroll > .dtc-ref-stop:nth-child(7):not(.dtc-ref-end) .dtc-ref-response p{font-size:clamp(13px,2.25cqh,17px);line-height:1.35;}
+}
